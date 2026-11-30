@@ -32,7 +32,7 @@ jobs:
           path: '.'
       # deploy-pages lista los artefactos del run justo despues de subirlos, y
       # esa lista de GitHub es eventualmente consistente: desde el 19-nov-26
-      # devuelve "Found 0 artifact(s)" en ~4 de cada 10 runs, ~200 ms despues
+      # devuelve "Found 0 artifact(s)" en 7 de 22 runs (19 al 30-nov), ~200 ms despues
       # de que la subida termine bien. El primer intento no tumba el job; se
       # espera y se reintenta UNA vez sin volver a subir (un segundo artefacto
       # con el mismo nombre falla con "Multiple artifacts", que es lo que le
