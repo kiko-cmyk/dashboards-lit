@@ -21,7 +21,7 @@ jobs:
   deploy:
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -30,7 +30,21 @@ jobs:
       - uses: actions/upload-pages-artifact@v4
         with:
           path: '.'
+      # deploy-pages lista los artefactos del run justo despues de subirlos, y
+      # esa lista de GitHub es eventualmente consistente: desde el 19-nov-26
+      # devuelve "Found 0 artifact(s)" en ~4 de cada 10 runs, ~200 ms despues
+      # de que la subida termine bien. El primer intento no tumba el job; se
+      # espera y se reintenta UNA vez sin volver a subir (un segundo artefacto
+      # con el mismo nombre falla con "Multiple artifacts", que es lo que le
+      # pasa al boton "Re-run" de la UI: para relanzar a mano, "Run workflow").
       - id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Wait before retrying deploy
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 20
+      - id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
       - name: Notify Slack on failure
         if: failure()
