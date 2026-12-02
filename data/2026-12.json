@@ -1,132 +1,184 @@
 {
   "month": "2026-12",
-  "generated_at": "2026-12-01T16:00:12.223947+00:00",
+  "generated_at": "2026-12-02T08:00:15.356275+00:00",
   "meta": {
     "totals": {
-      "spend": 692.27,
-      "impressions": 63959,
-      "clicks": 402,
-      "reach": 32739,
-      "purchases": 9.0,
-      "revenue": 292.95,
-      "ctr": 0.63,
-      "cpc": 1.72,
-      "cpm": 10.82,
-      "cpa": 76.92,
-      "roas": 0.42
+      "spend": 1321.13,
+      "impressions": 113583,
+      "clicks": 1417,
+      "reach": 61715,
+      "purchases": 18.0,
+      "revenue": 585.9,
+      "ctr": 1.25,
+      "cpc": 0.93,
+      "cpm": 11.63,
+      "cpa": 73.4,
+      "roas": 0.44
     },
     "daily": [
       {
         "date": "2026-12-01",
-        "spend": 692.27,
-        "impressions": 63959,
-        "clicks": 402,
-        "reach": 32739,
-        "purchases": 9.0,
-        "revenue": 292.95,
-        "ctr": 0.63,
-        "cpc": 1.72,
-        "cpm": 10.82,
-        "cpa": 76.92,
-        "roas": 0.42
+        "spend": 1144.19,
+        "impressions": 103236,
+        "clicks": 1216,
+        "reach": 55614,
+        "purchases": 17.0,
+        "revenue": 557.55,
+        "ctr": 1.18,
+        "cpc": 0.94,
+        "cpm": 11.08,
+        "cpa": 67.31,
+        "roas": 0.49
+      },
+      {
+        "date": "2026-12-02",
+        "spend": 176.94,
+        "impressions": 10347,
+        "clicks": 201,
+        "reach": 8452,
+        "purchases": 1.0,
+        "revenue": 28.35,
+        "ctr": 1.94,
+        "cpc": 0.88,
+        "cpm": 17.1,
+        "cpa": 176.94,
+        "roas": 0.16
       }
     ],
     "campaigns": [
       {
         "campaign": "PERF AO COST CAP | PROSP | BROAD | ES | 202611",
-        "spend": 692.27,
-        "impressions": 63959,
-        "clicks": 402,
-        "reach": 32739,
-        "purchases": 9.0,
-        "revenue": 292.95,
-        "ctr": 0.63,
-        "cpc": 1.72,
-        "cpm": 10.82,
-        "cpa": 76.92,
-        "roas": 0.42
+        "spend": 1321.13,
+        "impressions": 113583,
+        "clicks": 1417,
+        "reach": 61715,
+        "purchases": 18.0,
+        "revenue": 585.9,
+        "ctr": 1.25,
+        "cpc": 0.93,
+        "cpm": 11.63,
+        "cpa": 73.4,
+        "roas": 0.44
       }
     ],
     "adsets": [
       {
         "campaign": "PERF AO COST CAP | PROSP | BROAD | ES | 202611",
-        "adset": "TEST | BROAD | ES | 202611 - BLACK FRIDAY",
-        "spend": 692.27,
-        "impressions": 63959,
-        "clicks": 402,
-        "reach": 32739,
+        "adset": "TEST | BROAD | ES | 202611 - UGC",
+        "spend": 532.09,
+        "impressions": 40119,
+        "clicks": 948,
+        "reach": 33224,
         "purchases": 9.0,
         "revenue": 292.95,
-        "ctr": 0.63,
-        "cpc": 1.72,
-        "cpm": 10.82,
-        "cpa": 76.92,
-        "roas": 0.42
+        "ctr": 2.36,
+        "cpc": 0.56,
+        "cpm": 13.26,
+        "cpa": 59.12,
+        "roas": 0.55
+      },
+      {
+        "campaign": "PERF AO COST CAP | PROSP | BROAD | ES | 202611",
+        "adset": "TEST | BROAD | ES | 202611 - BLACK FRIDAY",
+        "spend": 789.04,
+        "impressions": 73464,
+        "clicks": 469,
+        "reach": 36103,
+        "purchases": 9.0,
+        "revenue": 292.95,
+        "ctr": 0.64,
+        "cpc": 1.68,
+        "cpm": 10.74,
+        "cpa": 87.67,
+        "roas": 0.37
       }
     ],
     "platforms": [
       {
         "platform": "audience_network",
-        "spend": 5.39,
-        "impressions": 1739,
-        "clicks": 63,
-        "reach": 316,
+        "spend": 6.42,
+        "impressions": 2466,
+        "clicks": 81,
+        "reach": 385,
         "purchases": 1.0,
         "revenue": 28.35,
-        "ctr": 3.62,
-        "cpc": 0.09,
-        "cpm": 3.1,
-        "cpa": 5.39,
-        "roas": 5.26
+        "ctr": 3.28,
+        "cpc": 0.08,
+        "cpm": 2.6,
+        "cpa": 6.42,
+        "roas": 4.42
       },
       {
         "platform": "facebook",
-        "spend": 71.04,
-        "impressions": 6773,
-        "clicks": 44,
-        "reach": 4176,
-        "purchases": 0.0,
-        "revenue": 0.0,
-        "ctr": 0.65,
-        "cpc": 1.61,
-        "cpm": 10.49,
-        "cpa": 0.0,
-        "roas": 0.0
+        "spend": 174.09,
+        "impressions": 16263,
+        "clicks": 460,
+        "reach": 11053,
+        "purchases": 1.0,
+        "revenue": 28.35,
+        "ctr": 2.83,
+        "cpc": 0.38,
+        "cpm": 10.7,
+        "cpa": 174.09,
+        "roas": 0.16
       },
       {
         "platform": "instagram",
-        "spend": 612.61,
-        "impressions": 54829,
-        "clicks": 293,
-        "reach": 28517,
-        "purchases": 8.0,
-        "revenue": 264.6,
-        "ctr": 0.53,
-        "cpc": 2.09,
-        "cpm": 11.17,
-        "cpa": 76.58,
-        "roas": 0.43
+        "spend": 1133.41,
+        "impressions": 94137,
+        "clicks": 872,
+        "reach": 52338,
+        "purchases": 16.0,
+        "revenue": 529.2,
+        "ctr": 0.93,
+        "cpc": 1.3,
+        "cpm": 12.04,
+        "cpa": 70.84,
+        "roas": 0.47
       },
       {
         "platform": "threads",
-        "spend": 3.23,
-        "impressions": 618,
-        "clicks": 2,
-        "reach": 583,
+        "spend": 4.13,
+        "impressions": 717,
+        "clicks": 4,
+        "reach": 671,
         "purchases": 0.0,
         "revenue": 0.0,
-        "ctr": 0.32,
-        "cpc": 1.62,
-        "cpm": 5.23,
+        "ctr": 0.56,
+        "cpc": 1.03,
+        "cpm": 5.76,
         "cpa": 0.0,
         "roas": 0.0
       }
     ],
     "creatives": [
       {
+        "creative_id": "1023387647475173",
+        "ad_name": "UGC ELLIN BYSELL | 202611",
+        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t15.5256-10/886750195_1893422122002635_4778093801803872397_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=wsFTsCablX0Q7kNvwEHOAaj&_nc_oc=Adoskz2qpHJ91Y8Yfyjr1GhxS4otvuXxY2EwXfUXmJg9gYYRMvb9Ve-xRoZC0DqDh-HcdpVZAXbRH5xlW9xd_dr9&_nc_zt=23&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=KlNxVGw-LtkF13oId0enMQ&_nc_tpa=Q5bMBQKxReehA7Bcn6DVvaNhsTHtNsyLYR4GHLmvGIeX8d5VZeX-KcDTY6cPdXSM2iRog4WmGkFgGpjR&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQX87Zzu1Y77ZMZVaiZBdj-QlsDrxQ8LInvUwjlBP7Nkvg&oe=6B158B48",
+        "title": "Hidratación de verdad para rendir mejor",
+        "body": "Las 4 de la tarde y el cuerpo pidiéndome otro café ☕️… hasta que me di cuenta de que no me faltaba café, me faltaba hidratarme bien.\n\nDurante el día pierdes sodio, potasio y magnesio sin darte cuenta, y el agua sola no los repone. Ahora, a esa hora, me preparo un LIT de limón con hielo:\n\n✅ 500 mg de sodio, 150 mg de potasio y 60 mg de magnesio\n✅ Cero azúcar, sin colorantes ni conservantes\n✅ Limón con un toque de sal. Riquísimo 🍋",
+        "campaigns": [
+          "PERF AO COST CAP | PROSP | BROAD | ES | 202611"
+        ],
+        "adsets": [
+          "TEST | BROAD | ES | 202611 - UGC"
+        ],
+        "spend": 319.85,
+        "impressions": 25810,
+        "clicks": 649,
+        "reach": 23611,
+        "purchases": 6.0,
+        "revenue": 198.45,
+        "ctr": 2.51,
+        "cpc": 0.49,
+        "cpa": 53.31,
+        "roas": 0.62
+      },
+      {
         "creative_id": "30431972376392504",
         "ad_name": "IMG BF 18 | 202611",
-        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/3789630952835799729?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJ2tumxXV2AQtUuGV5bc5EBuod97Qc8YytsGqa20kvrpbP9hN-L_7ioiIJKqunN4x-VOqtpDzaz88j-eLADJie1N_4UcxyBtIXOwQpp0xiE1H1MQHZHVHTevhEYWzBGtEgGdLEkYPP5tpBYvgn_fEBl&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=EFVQAdLgMGMgiNIFdaVp1A&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQLXQ2r5lTUNQWginC8Tfpo-Kak6Pm9Y0o43ovZ8o84_wPSj0U918ygYRH8d00FjSVWZC1JGlnV0&_nc_enc=U5xc2iXARJO77Ie5OZLkRmJ2pR9HmoL6LfyCW_Q8Q731P32CMon8GymKBouYuHrZFBC1lgRi7scAty9uqxgD32Kw5YZu4w7ZzWkn6yz_2Jm2cnA&oh=06_Q3_FAYyVa5L8JLO_Uk48GrdwhIOV352ok19WaAvIlgCn7LRM&oe=6B10C593",
+        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/3789630952835799729?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJ2tumxXV2AQtUuGV5bc5EBuod97Qc8YytsGqa20kvrpbP9hN-L_7ioiIJKqunN4x-VOqtpDzaz88j-eLADJie1N_4UcxyBtIXOwQpp0xiE1H1MQHZHVHTevhEYWzBGtEgGdLEkYPP5tpBYvgn_fEBl&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=KlNxVGw-LtkF13oId0enMQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQK7T4jqoWkJ3ZHgEy6zjagLKMgJgMLxvFwHbP4H0k7a49ImVswdkj2AB-P05AAXvmErXhyQqK29&_nc_enc=U-lh5jSIIzpsw54bl3feWGfjUpdQaDTTlyFNWnrPFCHLMlTMhOo5m-XX4NwwkRz5hbtTsCEzYkaWePj47G4bX6pT36qVSdz0qCuAhizs69IA67o&oh=06_Q3_FARGxjCMm7h2ZbwemzdeF__MwiYKQOZtvB7yCWPY_j9-2&oe=6B11A693",
         "title": "2x1 BLACK FRIDAY",
         "body": "Este Black Friday solo prometemos lo que podemos cumplir: sodio, potasio y magnesio. Y un 2x1 en todas nuestras cajas: compra una y llévate otra gratis hasta el 30/11.\n\nPara que sudes por un buen resultado, no por el precio.",
         "campaigns": [
@@ -135,21 +187,21 @@
         "adsets": [
           "TEST | BROAD | ES | 202611 - BLACK FRIDAY"
         ],
-        "spend": 125.94,
-        "impressions": 11657,
-        "clicks": 64,
-        "reach": 8902,
+        "spend": 154.06,
+        "impressions": 14720,
+        "clicks": 86,
+        "reach": 10780,
         "purchases": 0.0,
         "revenue": 0.0,
-        "ctr": 0.55,
-        "cpc": 1.97,
+        "ctr": 0.58,
+        "cpc": 1.79,
         "cpa": 0.0,
         "roas": 0.0
       },
       {
-        "creative_id": "4381124978844083",
-        "ad_name": "IMG BF 14 | 202611",
-        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/6380578403974095064?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQLwi_lUdNoMrhLqpwdxByCZiGwKgsL4Muv1qq5yzNss_GD-YxGFLMxzb8rAdFT06MNA6L5FlN6tXMp9kmxBb0af4mkr0QlKtO_1CarGP6-uGP3Ne4pv1YvtcyelzG3Ym3fbFyB8xFTpb-0XTSQQg6B1&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=EFVQAdLgMGMgiNIFdaVp1A&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQLPofhtiz3qeu19t6ZC21LUxLzrJNWe_Dxj-mLdonob71xoTJDLIOFf6h_ySC6ukokjPX0gVJ_d&_nc_enc=U_DiBdtSR8LOB_dkBqnJ37WJuhZ4SF9aRNDyRZYuJyKROLsGxg1YM9zYsMys1z7HvxYRKa7_yJez5TxpGdvfy61V4tyAYHDAxk9KewNqqGaESgQ&oh=06_Q3_FAQlac0l66ORQlZ-e0flbdzdPonNrplCkPNyHmVX_q1V5&oe=6B10D9DD",
+        "creative_id": "1222943210062334",
+        "ad_name": "IMG BF 1 | 202611",
+        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/1495362351219676085?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQIHF4hADlDN1p8tGo3mpar5jal8uphTOi0yhsNe7mZbqZKMVE6vvyf-SNfO-SowhurbmUfnG1WFNQjvpb5svz_u91ETF7TpW-TT8w-R3woChKD6vZAnHFTeLo2NGlE_IbH_aFnwb_IOA19zTssW5A6X&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=KlNxVGw-LtkF13oId0enMQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQIZGt99dfLiRdrCq5RMdFt-ZM6XKd-Uc24xnhFnm-HHlkN4Jbu20eLeqba77v2-lMdGsMHFO-tB&_nc_enc=U4_734HmG-JUDRVQi7XO2SELwjmFtHVlWJ_QnCPDYKdgCqKYznFRNZ0DBNBmfuWcftityfdF0LkIt86SlQvjTF--TBW1jtOC4jULjQdjhKYUUH8&oh=06_Q3_FAT-mEfgoS2-HBgxIh791wlp_7Lt3MEXhhbBxj_B4Xywg&oe=6B1197E5",
         "title": "2x1 BLACK FRIDAY",
         "body": "Este Black Friday solo prometemos lo que podemos cumplir: sodio, potasio y magnesio. Y un 2x1 en todas nuestras cajas: compra una y llévate otra gratis hasta el 30/11.\n\nPara que sudes por un buen resultado, no por el precio.",
         "campaigns": [
@@ -158,44 +210,67 @@
         "adsets": [
           "TEST | BROAD | ES | 202611 - BLACK FRIDAY"
         ],
-        "spend": 101.51,
-        "impressions": 8891,
+        "spend": 108.73,
+        "impressions": 8202,
+        "clicks": 69,
+        "reach": 6603,
+        "purchases": 2.0,
+        "revenue": 66.15,
+        "ctr": 0.84,
+        "cpc": 1.58,
+        "cpa": 54.37,
+        "roas": 0.61
+      },
+      {
+        "creative_id": "4381124978844083",
+        "ad_name": "IMG BF 14 | 202611",
+        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/6380578403974095064?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQLwi_lUdNoMrhLqpwdxByCZiGwKgsL4Muv1qq5yzNss_GD-YxGFLMxzb8rAdFT06MNA6L5FlN6tXMp9kmxBb0af4mkr0QlKtO_1CarGP6-uGP3Ne4pv1YvtcyelzG3Ym3fbFyB8xFTpb-0XTSQQg6B1&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=KlNxVGw-LtkF13oId0enMQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQLwkR_-rJMBa-w466HLMazFjLKcDBP571IOTibpv-mdYpH8jj5BVWXaxPmElpW-ebcfygcZbTMN&_nc_enc=U62J0QHwygGh89PVkAH605dTKX9AWXnNXak5uXLa5edK6mkmk8yzhpmSGP047CEXWJ6NFpavnZ3nNtfjw6N-SeSHS1VnxN4mHHKt_NOnyHT7iqo&oh=06_Q3_FAdP5kdSXaqtDLZAKo77mfETD52p3iY1UmyQGcU1nQnl9&oe=6B11BADD",
+        "title": "2x1 BLACK FRIDAY",
+        "body": "Este Black Friday solo prometemos lo que podemos cumplir: sodio, potasio y magnesio. Y un 2x1 en todas nuestras cajas: compra una y llévate otra gratis hasta el 30/11.\n\nPara que sudes por un buen resultado, no por el precio.",
+        "campaigns": [
+          "PERF AO COST CAP | PROSP | BROAD | ES | 202611"
+        ],
+        "adsets": [
+          "TEST | BROAD | ES | 202611 - BLACK FRIDAY"
+        ],
+        "spend": 102.62,
+        "impressions": 8938,
         "clicks": 48,
-        "reach": 7360,
+        "reach": 7380,
         "purchases": 3.0,
         "revenue": 94.5,
         "ctr": 0.54,
-        "cpc": 2.11,
-        "cpa": 33.84,
-        "roas": 0.93
+        "cpc": 2.14,
+        "cpa": 34.21,
+        "roas": 0.92
       },
       {
-        "creative_id": "1222943210062334",
-        "ad_name": "IMG BF 1 | 202611",
-        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/1495362351219676085?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQIHF4hADlDN1p8tGo3mpar5jal8uphTOi0yhsNe7mZbqZKMVE6vvyf-SNfO-SowhurbmUfnG1WFNQjvpb5svz_u91ETF7TpW-TT8w-R3woChKD6vZAnHFTeLo2NGlE_IbH_aFnwb_IOA19zTssW5A6X&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=EFVQAdLgMGMgiNIFdaVp1A&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQLeOMyxwahcwGTGObmSCerl-TH-jgRbksJsKQym9MBKSvB3BLc6XGM1GMUDyvyFOSc9czjHPmA6&_nc_enc=Uwa1cs8L-zfPJF41PsbCWB2ZfvVAWUiB1_IErMH_iddphm8eSPJmYHHSWJdnUarM6485-x_RH-5ZglFqa6IWjMcGhLFHER1ghIJjXpobhBQalq4&oh=06_Q3_FAZXtEFMtvc9UeLrA7TOMGIRbVLThBmNYkKw8Gv_mixmj&oe=6B10B6E5",
-        "title": "2x1 BLACK FRIDAY",
-        "body": "Este Black Friday solo prometemos lo que podemos cumplir: sodio, potasio y magnesio. Y un 2x1 en todas nuestras cajas: compra una y llévate otra gratis hasta el 30/11.\n\nPara que sudes por un buen resultado, no por el precio.",
+        "creative_id": "1864967318178422",
+        "ad_name": "UGC SARA ZIMNY | 202611",
+        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t15.5256-10/907487297_1865898021528079_3067040438306089367_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=WWAMr3f9bxIQ7kNvwHvpr1q&_nc_oc=AdoRUDV8_qb4pGiQ00VL47A4SmPKxngF6thz8_teaufD-flel2fUr1ZHubr4o9MhMzUmYknWPy5tPQLhYOacn4D4&_nc_zt=23&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=KlNxVGw-LtkF13oId0enMQ&_nc_tpa=Q5bMBQLq-4rdPPocaAEilkjmfnZk4qDWirGK8E3xUpUvrz6-Tw2pCSwlbqBxxwujLsnci2k3YsTt0v-5&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQU9_9LKlaQ6FVxF59Ne3VjpPfMKTw4xHKWnebDiBh5LDA&oe=6B15A451",
+        "title": "Hidratación de verdad para rendir mejor",
+        "body": "Los electrolitos son los minerales que pierdes al sudar: sodio, potasio y magnesio.\n\nPuedes tomarlos por la mañana o por la tarde; antes, durante o después de entrenar. El sobre se adapta a tu día.\n\n500 mg de sodio, 150 mg de potasio y 60 mg de magnesio. Cero azúcar.",
         "campaigns": [
           "PERF AO COST CAP | PROSP | BROAD | ES | 202611"
         ],
         "adsets": [
-          "TEST | BROAD | ES | 202611 - BLACK FRIDAY"
+          "TEST | BROAD | ES | 202611 - UGC"
         ],
-        "spend": 95.05,
-        "impressions": 7094,
-        "clicks": 58,
-        "reach": 5744,
-        "purchases": 2.0,
-        "revenue": 66.15,
-        "ctr": 0.82,
-        "cpc": 1.64,
-        "cpa": 47.52,
-        "roas": 0.7
+        "spend": 102.11,
+        "impressions": 6461,
+        "clicks": 88,
+        "reach": 5858,
+        "purchases": 1.0,
+        "revenue": 28.35,
+        "ctr": 1.36,
+        "cpc": 1.16,
+        "cpa": 102.11,
+        "roas": 0.28
       },
       {
         "creative_id": "28832868279743060",
         "ad_name": "IMG BF 21 | 202611",
-        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/933367895_1178093888503306_3548371917936665232_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=QbXWR_xdWMUQ7kNvwEiaAis&_nc_oc=AdqsKWkgTbORva1EW9R2f3p5p8Z-hhwkkHzYPGlznSlXoWMRx0595ZelrP8jHlaavr0bfSSiM78YeRNTrWwFiZkG&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=EFVQAdLgMGMgiNIFdaVp1A&_nc_tpa=Q5bMBQJRPs4Ha7J9PaOOOCnKQGNzYEjybHaJyp2CxOdDEi-SWjdXMrAIOIE7OTC51pR0pdZnRUYIgnyL&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQVVIb-bHUw3-Y3xxHQdtHu7SiCO0eq5mTybRFp1Gq5FpQ&oe=6B14C42C",
+        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/933367895_1178093888503306_3548371917936665232_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=QbXWR_xdWMUQ7kNvwEiaAis&_nc_oc=AdqsKWkgTbORva1EW9R2f3p5p8Z-hhwkkHzYPGlznSlXoWMRx0595ZelrP8jHlaavr0bfSSiM78YeRNTrWwFiZkG&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=KlNxVGw-LtkF13oId0enMQ&_nc_tpa=Q5bMBQL6_jeSMefcLFsNyzympsv-YrPqtOXt7BRdMXs3Dxfg-MnwG9t7vTMui6MFAYlqtdYdi0DusC5M&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQX7JjQHZPJ9FKupAOJsb1qF4pqlnlU1PUXjtr42K_QcTA&oe=6B15A52C",
         "title": null,
         "body": null,
         "campaigns": [
@@ -204,21 +279,21 @@
         "adsets": [
           "TEST | BROAD | ES | 202611 - BLACK FRIDAY"
         ],
-        "spend": 75.49,
-        "impressions": 8984,
-        "clicks": 54,
-        "reach": 7394,
+        "spend": 89.54,
+        "impressions": 10547,
+        "clicks": 62,
+        "reach": 8580,
         "purchases": 2.0,
         "revenue": 56.7,
-        "ctr": 0.6,
-        "cpc": 1.4,
-        "cpa": 37.74,
-        "roas": 0.75
+        "ctr": 0.59,
+        "cpc": 1.44,
+        "cpa": 44.77,
+        "roas": 0.63
       },
       {
-        "creative_id": "1005079205986689",
-        "ad_name": "IMG BF 5 | 202611",
-        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/5063081675235825888?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKfRNSucPDHp5Ubajceh_vDWDRbUeBjVb5hWIxo545jPl0QmnTpnoYv6_ZFa7roTxqJEe9dBP75aSwAYg9IA3pvGL0W6FrYYRsNVzsu00xyTzvugP1PphVlP61M3_JcNhwei5xpy7g2SqBHI1yaSDcd&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=EFVQAdLgMGMgiNIFdaVp1A&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQLY4TmiBbDlxNH79NVLLBc4eNq3FtEzznqcXe_CRiLpGE7G9LnFEJjqwyb0VHVXGTL664xHYcr9&_nc_enc=U20dF2tLp04AgQqFIq3_FAMwx4pDOQIhMmK-tvCeR6A-W58Yb_z_eC2R3GuUkyoj_g04fvogi1qKei-y3hWmZeQLgnNwpmyYXa_5fSNsKPzD9kY&oh=06_Q3_FARH6geKiTvnbMriaMxA6hZiZSVEGfcRO1rz9WCxgciat&oe=6B10DA90",
+        "creative_id": "2185304298861018",
+        "ad_name": "IMG BF 15 | 202611",
+        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/22659631910378825?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKIpVSqPPyG6Dx29vNyqAGUDazyY4wDvGZ3dsOhCOQMNn0Rqm-5h75C--iiqHYn69l9EUk9XtWqaTGB-PBJFiDwI8b81jfOPIWdOrUG0f7ZWvR8HhuJKOGHhU6isgxQ2cm4zV311dXwF83-HEl_ODJq&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=KlNxVGw-LtkF13oId0enMQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQL4qv1WF8NpSTNGnLKAuSo2hIRsI2zAqNp3FxeD_O3UJLqGUUrSdRu0EzoK7WxPWNTzmzlyvX7M&_nc_enc=U4UchhAP4j21ySQtYSoH5Pc1cIKCW42oNOwY5rA7MpF_2vc37VoBEyj-3jcbC5lU3nlhsoCrfeESDD9NdSQ6FzJJzq2NxVgzoZ1YFiA0mFsOgBA&oh=06_Q3_FAQpPULF8elw9WXY29OByKcb3P3ECASzxEJwHs13_agCm&oe=6B11B6BF",
         "title": "2x1 BLACK FRIDAY",
         "body": "Este Black Friday solo prometemos lo que podemos cumplir: sodio, potasio y magnesio. Y un 2x1 en todas nuestras cajas: compra una y llévate otra gratis hasta el 30/11.\n\nPara que sudes por un buen resultado, no por el precio.",
         "campaigns": [
@@ -227,10 +302,56 @@
         "adsets": [
           "TEST | BROAD | ES | 202611 - BLACK FRIDAY"
         ],
-        "spend": 67.67,
-        "impressions": 5901,
+        "spend": 76.45,
+        "impressions": 7444,
+        "clicks": 34,
+        "reach": 5785,
+        "purchases": 0.0,
+        "revenue": 0.0,
+        "ctr": 0.46,
+        "cpc": 2.25,
+        "cpa": 0.0,
+        "roas": 0.0
+      },
+      {
+        "creative_id": "2404663276955984",
+        "ad_name": "IMG BF 13 | 202611",
+        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/16584610456140321961?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQIHJfnxhpimjPCaf1U-W5PxZ9SzZAytfyB_W2JnQBrMn4VOQRxliekWnM4BWUKl6At5bmjQXNci3mPNJFuSsDdVSfh5MLvBkKCy6l6DwJKflHXLK4snL37IaHM6cVwGjWwhfR4GBSa_isK9C2gNabET&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=KlNxVGw-LtkF13oId0enMQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJ-v0iOYGILgRHgI3OEEo44rMCDeCVIFRwVIhTYEQIO_2R1jhapFlR3Fe13VvaOXV4fcF56BPPu&_nc_enc=UzodB0jpX_UcSnRQEgIKPwFD4IkZUHxphY_kekzXW5Kf9lRh0xOD1DVynrzL56n642p7WsMvkuDSuHKJivrU9SAhoHnTUog83uFrDf8PUuXsuj4&oh=06_Q3_FAV4dGDRaVZ3HxRUJ31UE5Zr9p1FUD58sSeejjkvacb_o&oe=6B11C71D",
+        "title": "2x1 BLACK FRIDAY",
+        "body": "Este Black Friday solo prometemos lo que podemos cumplir: sodio, potasio y magnesio. Y un 2x1 en todas nuestras cajas: compra una y llévate otra gratis hasta el 30/11.\n\nPara que sudes por un buen resultado, no por el precio.",
+        "campaigns": [
+          "PERF AO COST CAP | PROSP | BROAD | ES | 202611"
+        ],
+        "adsets": [
+          "TEST | BROAD | ES | 202611 - BLACK FRIDAY"
+        ],
+        "spend": 68.16,
+        "impressions": 7627,
+        "clicks": 41,
+        "reach": 6042,
+        "purchases": 1.0,
+        "revenue": 37.8,
+        "ctr": 0.54,
+        "cpc": 1.66,
+        "cpa": 68.16,
+        "roas": 0.55
+      },
+      {
+        "creative_id": "1005079205986689",
+        "ad_name": "IMG BF 5 | 202611",
+        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/5063081675235825888?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKfRNSucPDHp5Ubajceh_vDWDRbUeBjVb5hWIxo545jPl0QmnTpnoYv6_ZFa7roTxqJEe9dBP75aSwAYg9IA3pvGL0W6FrYYRsNVzsu00xyTzvugP1PphVlP61M3_JcNhwei5xpy7g2SqBHI1yaSDcd&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=KlNxVGw-LtkF13oId0enMQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQLsHK52yVNRkEPC0V8fPNvAfXPOKpnXVyWSJNJYMxKYcPdAaZ5o3N7QyQyNS44X69vD3u1lhM4u&_nc_enc=U96gqNfXgG3Q_x_CnEFk7fyf88chBrpuDbSwimmuehO6oOMlyYjB_kH4DEN639htP6wvNpyKosSJMvqGkTqtGp27vBXUvA6N5H5OO9WqyLSkyxo&oh=06_Q3_FAUxSJ5KFeeL8danweg1MA_xjgCqUbaNK8TkqBKjovReO&oe=6B11BB90",
+        "title": "2x1 BLACK FRIDAY",
+        "body": "Este Black Friday solo prometemos lo que podemos cumplir: sodio, potasio y magnesio. Y un 2x1 en todas nuestras cajas: compra una y llévate otra gratis hasta el 30/11.\n\nPara que sudes por un buen resultado, no por el precio.",
+        "campaigns": [
+          "PERF AO COST CAP | PROSP | BROAD | ES | 202611"
+        ],
+        "adsets": [
+          "TEST | BROAD | ES | 202611 - BLACK FRIDAY"
+        ],
+        "spend": 67.92,
+        "impressions": 5933,
         "clicks": 51,
-        "reach": 5216,
+        "reach": 5245,
         "purchases": 0.0,
         "revenue": 0.0,
         "ctr": 0.86,
@@ -239,55 +360,32 @@
         "roas": 0.0
       },
       {
-        "creative_id": "2185304298861018",
-        "ad_name": "IMG BF 15 | 202611",
-        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/22659631910378825?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQKIpVSqPPyG6Dx29vNyqAGUDazyY4wDvGZ3dsOhCOQMNn0Rqm-5h75C--iiqHYn69l9EUk9XtWqaTGB-PBJFiDwI8b81jfOPIWdOrUG0f7ZWvR8HhuJKOGHhU6isgxQ2cm4zV311dXwF83-HEl_ODJq&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=EFVQAdLgMGMgiNIFdaVp1A&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJ7U8IruebYRHz0Gh2oZ0PMg0vbCiOlsgWVxohA4Pvifp-fzqapa8lOGMK3UG9FowrPMnfIP9rh&_nc_enc=U_6XaSt2aodXGPq2pPouP5WR9Gu2xPBUhLezoELbICSTuu5W4ejaebFz_sw3uSmd8ugZb_RwOM6hTwUIFl1609UMfurihjDi57DvfQtcfjo4elM&oh=06_Q3_FAS1wTcrt2xwl7djzUs0Vb08_-3YjVBlv19tqsHzwe4Fc&oe=6B10D5BF",
-        "title": "2x1 BLACK FRIDAY",
-        "body": "Este Black Friday solo prometemos lo que podemos cumplir: sodio, potasio y magnesio. Y un 2x1 en todas nuestras cajas: compra una y llévate otra gratis hasta el 30/11.\n\nPara que sudes por un buen resultado, no por el precio.",
+        "creative_id": "1840459430538734",
+        "ad_name": "UGC LAURA SICRE | 202612",
+        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t15.5256-10/936887939_4090618634577897_295215872996864096_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=GSwdkrZLkcUQ7kNvwE5vzIT&_nc_oc=Adp0Sd4rdDD_Mgb0yRfcSWECLUkDWFzpds4sT0QjAgJs8lsovA5ZUZjNDay0OEgKNslXf7G3X7ewQfzl5PKGJgv4&_nc_zt=23&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=KlNxVGw-LtkF13oId0enMQ&_nc_tpa=Q5bMBQJs6iqzSDdClRfiMD2yJkhUtK8ZCz6OgNhnMEuDEXL-SiR6PPOUXo7wAy0a2dTgVvIVuxLRIrVL&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQWmia1scjVxiow62mmR6fkQRkdPaCWBr1lTA2pL3QwJOg&oe=6B1591DC",
+        "title": "Hidratación de verdad para rendir mejor",
+        "body": "Lo que pedí: electrolitos para correr. Lo que me llegó: esto 💛\n\nEste mes, con tu suscripción a LIT te regalan la botella de acero. Con asa, de 600 ml y lista para cada tirada.\n\n500 mg de sodio, 150 mg de potasio y 60 mg de magnesio. Cero azúcar.",
         "campaigns": [
           "PERF AO COST CAP | PROSP | BROAD | ES | 202611"
         ],
         "adsets": [
-          "TEST | BROAD | ES | 202611 - BLACK FRIDAY"
+          "TEST | BROAD | ES | 202611 - UGC"
         ],
-        "spend": 60.09,
-        "impressions": 6008,
-        "clicks": 28,
-        "reach": 4637,
+        "spend": 56.08,
+        "impressions": 3672,
+        "clicks": 71,
+        "reach": 3245,
         "purchases": 0.0,
         "revenue": 0.0,
-        "ctr": 0.47,
-        "cpc": 2.15,
+        "ctr": 1.93,
+        "cpc": 0.79,
         "cpa": 0.0,
         "roas": 0.0
       },
       {
-        "creative_id": "2404663276955984",
-        "ad_name": "IMG BF 13 | 202611",
-        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/16584610456140321961?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQIHJfnxhpimjPCaf1U-W5PxZ9SzZAytfyB_W2JnQBrMn4VOQRxliekWnM4BWUKl6At5bmjQXNci3mPNJFuSsDdVSfh5MLvBkKCy6l6DwJKflHXLK4snL37IaHM6cVwGjWwhfR4GBSa_isK9C2gNabET&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=EFVQAdLgMGMgiNIFdaVp1A&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQII_H2rkZWqD-BSGHYhqcWlS8QfuygsCvUqdsqSfnFZX136OjUtthq0_sGv9CLSj4-kL4IUMOOV&_nc_enc=U3zqGISolFLMsqzdq_k6DKYcbB3p4Eixg3uQ4b40u_UOGJLsxjWgptI7O-lSyGbagxlQRmfvJ7ixJ0vRK3lTYlOpuXTlJSrLKoK3q85pHrfq9KI&oh=06_Q3_FAZXF8vGEGB9kECBmoM38NKk7a8fC40tX8rTM-qnQNPx7&oe=6B10E61D",
-        "title": "2x1 BLACK FRIDAY",
-        "body": "Este Black Friday solo prometemos lo que podemos cumplir: sodio, potasio y magnesio. Y un 2x1 en todas nuestras cajas: compra una y llévate otra gratis hasta el 30/11.\n\nPara que sudes por un buen resultado, no por el precio.",
-        "campaigns": [
-          "PERF AO COST CAP | PROSP | BROAD | ES | 202611"
-        ],
-        "adsets": [
-          "TEST | BROAD | ES | 202611 - BLACK FRIDAY"
-        ],
-        "spend": 54.57,
-        "impressions": 6267,
-        "clicks": 30,
-        "reach": 5074,
-        "purchases": 1.0,
-        "revenue": 37.8,
-        "ctr": 0.48,
-        "cpc": 1.82,
-        "cpa": 54.57,
-        "roas": 0.69
-      },
-      {
         "creative_id": "996889513007137",
         "ad_name": "IMG BF 19 | 202611",
-        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/11682091791403212760?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQLo-Nk92Lob64jSecU0kdTytZBro-i7KDNTWnx3aZWjn6amsu2Pn5GXeskkyyyzNiIzgT9WLnOkjt49ISm9TL9rIdt0OYiyzbrYhAzPvMKJSTR_QweOarkSzW13dRojueXwxDnX47ozSDRT9zTVe9jy&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=EFVQAdLgMGMgiNIFdaVp1A&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJS_hPC1ES9Qpnn8Or-NmrWML1wS2sE6shECK1REOZgfv53vIc4oTaBSZkd_ymRT6kvZFgd0gJ0&_nc_enc=U-nK1QJrKNeVg_7Yvp9eHXiGJvxAThoTrBrX1CAXOoWP5ypSGg01ScBOSt4CBoTqO2slPQGBNXzbgMvCLhrZm3RZf_L61B6o6PJbsIYcshJWFyQ&oh=06_Q3_FAfRWNkLsK-DY4HKepOaOULToal-Ms3uRKz7mCG25pujw&oe=6B10C4F2",
+        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/11682091791403212760?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQLo-Nk92Lob64jSecU0kdTytZBro-i7KDNTWnx3aZWjn6amsu2Pn5GXeskkyyyzNiIzgT9WLnOkjt49ISm9TL9rIdt0OYiyzbrYhAzPvMKJSTR_QweOarkSzW13dRojueXwxDnX47ozSDRT9zTVe9jy&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=KlNxVGw-LtkF13oId0enMQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQL_X3SA4PuhyCpSDvFOxyWOg3z9_ther_5KXawlGrOdYlzZPQx5dZBqmPF3kMGtfaz3groaSB3H&_nc_enc=UwEvE4hjOf3SPOnP0RCKQBK9JOwisRRGXiU0En8Tyi2Il6Ema-GmPv2oYqxIY1fr0c4ogyz5NeTh3MIPhxDCBFkb3eAPL-0TdhC9D4ddqmNhBl0&oh=06_Q3_FARHEIXf_8-PTSkccaf47YM1KSsMJil1H5yJ6xC-jVK1Z&oe=6B11A5F2",
         "title": "2x1 BLACK FRIDAY",
         "body": "Este Black Friday solo prometemos lo que podemos cumplir: sodio, potasio y magnesio. Y un 2x1 en todas nuestras cajas: compra una y llévate otra gratis hasta el 30/11.\n\nPara que sudes por un buen resultado, no por el precio.",
         "campaigns": [
@@ -296,21 +394,21 @@
         "adsets": [
           "TEST | BROAD | ES | 202611 - BLACK FRIDAY"
         ],
-        "spend": 31.97,
-        "impressions": 1917,
+        "spend": 32.23,
+        "impressions": 1931,
         "clicks": 13,
-        "reach": 1725,
+        "reach": 1732,
         "purchases": 0.0,
         "revenue": 0.0,
-        "ctr": 0.68,
-        "cpc": 2.46,
+        "ctr": 0.67,
+        "cpc": 2.48,
         "cpa": 0.0,
         "roas": 0.0
       },
       {
         "creative_id": "1849033039384765",
         "ad_name": "IMG BF 17 | 202611",
-        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/1448501808727364430?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQIJ57_nXr0tLVO_NChHrcT8fxieBlkjKtqKioG8vpWbvkSJy3Sl33OG6oFkPFtsBU52ZNo7BzLbhY0GtqEf1bliCvTWFtaup4WFjf0Z95yIs8RxHWLsiVKcc-viv7p7sTWygAz_DoTWVc9m9ZQqVCJ_&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=EFVQAdLgMGMgiNIFdaVp1A&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKRKjt0QhAm5o5HtMDWPNN7_qBy_hJ6-BWMLI-QQPoneRDWgdBipN6pnn6erzEpXnbXI_0p-u1R&_nc_enc=U-Ahz6Mkte6hShplKsFRgZpHwdmk1ZN9Jb9QFpcaljIGnxmm5LniSJhSuRPeBqQkLNmjO7GCCU5K2vypsFSODZ3K8vUOxgsG5K-imhXp70wdWMs&oh=06_Q3_FAQ1KhFj_lK5R1a3l8AXtT5kofmXyGqv39L467_5PJYqT&oe=6B10B403",
+        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/1448501808727364430?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQIJ57_nXr0tLVO_NChHrcT8fxieBlkjKtqKioG8vpWbvkSJy3Sl33OG6oFkPFtsBU52ZNo7BzLbhY0GtqEf1bliCvTWFtaup4WFjf0Z95yIs8RxHWLsiVKcc-viv7p7sTWygAz_DoTWVc9m9ZQqVCJ_&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=KlNxVGw-LtkF13oId0enMQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJV7kqnWqxfccudMMNCqqUn6O3_JyZlh9VfdnHWYNoCsk4P8qqKP9IIcRDzqnQ8eyYCUBzhPXF3&_nc_enc=U8Fh5EGlyK3woe6ytQDZ-zPFkLa7x4SzZQjc0CDfSC1k3etcsF_Sg2jyX88t6dpHXgo5Yz3NugZ0Q47MVWbCviyzfX_jSxQ8zcqrHU40-CBiJVc&oh=06_Q3_FAW93K7ZYTlEPThK1NsgaaNu63tFrzBNc3fk1j5mmQoHa&oe=6B119503",
         "title": "2x1 BLACK FRIDAY",
         "body": "Este Black Friday solo prometemos lo que podemos cumplir: sodio, potasio y magnesio. Y un 2x1 en todas nuestras cajas: compra una y llévate otra gratis hasta el 30/11.\n\nPara que sudes por un buen resultado, no por el precio.",
         "campaigns": [
@@ -319,21 +417,44 @@
         "adsets": [
           "TEST | BROAD | ES | 202611 - BLACK FRIDAY"
         ],
-        "spend": 28.05,
-        "impressions": 2853,
+        "spend": 28.34,
+        "impressions": 2860,
         "clicks": 18,
-        "reach": 2612,
+        "reach": 2615,
         "purchases": 1.0,
         "revenue": 37.8,
         "ctr": 0.63,
-        "cpc": 1.56,
-        "cpa": 28.05,
-        "roas": 1.35
+        "cpc": 1.57,
+        "cpa": 28.34,
+        "roas": 1.33
+      },
+      {
+        "creative_id": "2415730635627418",
+        "ad_name": "UGC INÉS MARCO | 202611",
+        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t15.5256-10/884501663_2189809095285152_5620172104576191168_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=kuVinPDAOW0Q7kNvwG4ExQa&_nc_oc=AdqszPE8OUVrylp7hUAhY1ZmcuL8xBwjrOAKgvTGD022smPxTEnSbBKTIzbALptOy76EMU1Zz2AdvpNeIU_pAR_M&_nc_zt=23&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=KlNxVGw-LtkF13oId0enMQ&_nc_tpa=Q5bMBQJwBbF9PB2OiNtg6EzawsUVnMX7kCR2W3vEjivRNnjNnYn6Ni75KiFrkjzIftJ05PSnWP2Sq15-&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQX2C0YR8nSwtNR2J_obdieSXh8rO_o7JWEBLVBPrTLZMw&oe=6B15985C",
+        "title": "Hidratación de verdad para rendir mejor",
+        "body": "Cuando entrenas dos veces al día, el sudor se lleva sodio, potasio y magnesio. \nY el sobre de LIT cabe en el bolsillo de la mochila. \n\n✅500 mg de sodio, 150 mg de potasio y 60 mg de magnesio\n✅Cero azúcar\n\n¿Cuántos días de doble sesión haces tú?",
+        "campaigns": [
+          "PERF AO COST CAP | PROSP | BROAD | ES | 202611"
+        ],
+        "adsets": [
+          "TEST | BROAD | ES | 202611 - UGC"
+        ],
+        "spend": 23.65,
+        "impressions": 1996,
+        "clicks": 75,
+        "reach": 1860,
+        "purchases": 1.0,
+        "revenue": 37.8,
+        "ctr": 3.76,
+        "cpc": 0.32,
+        "cpa": 23.65,
+        "roas": 1.6
       },
       {
         "creative_id": "2346640256089396",
         "ad_name": "IMG BF 12 | 202611",
-        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/870637627246733361?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQIuJNjjA1P3p7eL_c3pDtG_2ea0nx7ncA6XhZHgtHq0Cn3aqt2gsrF0PY4qCFGoLvFRhr4YrwbivQSK5FB_TmxmbV9b7X4SprdkLDLxjjC-v8wXQIwim1BsegqQnKYpkpyJVEdB-LaRiUHDWxuUNP3H&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=EFVQAdLgMGMgiNIFdaVp1A&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQLbJZx_tys6lD_wy-NqrAlZtjK1tz34-VAwR6WXbBK4OyxfcJ1TIyXAr37nIYsfoGvYcqVYXc5C&_nc_enc=U2AxFpzrUxhatolpnNgSjIqB0kJ3S6j5Rzt-0-f7imBPN1e1nZE1SXGhDEFiAHI3Sglvl45oxqHe08uQvm0k3nz6wOOPmVPnG3GZjjAqe8c7TfU&oh=06_Q3_FAeZ47AY6B_VQQIDsvBWba4a20rn1-ox_K403mkYNcErT&oe=6B10CD04",
+        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/870637627246733361?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQIuJNjjA1P3p7eL_c3pDtG_2ea0nx7ncA6XhZHgtHq0Cn3aqt2gsrF0PY4qCFGoLvFRhr4YrwbivQSK5FB_TmxmbV9b7X4SprdkLDLxjjC-v8wXQIwim1BsegqQnKYpkpyJVEdB-LaRiUHDWxuUNP3H&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=KlNxVGw-LtkF13oId0enMQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQIsffv5ugIxNJrYDP-511vPH8lw9hrt3BEqUCLKreBhDfvp5f-5lMB_NentJ1sDuPuQR5xAPQpR&_nc_enc=UzNEjL3j6J5t1in-HJN25IZQu0IMC0P6mJNpL39ePo0KAHUfgxeh6sbi9nkqt-aebnUDunkT9BOxiUcgITrRAipSd8gXYiU8J95X2PCVY1YlFhA&oh=06_Q3_FAS98_3wchcNdZ_jsvvAbxK04csJTiwASoB-HpNexbOUT&oe=6B11AE04",
         "title": "2x1 BLACK FRIDAY",
         "body": "Este Black Friday solo prometemos lo que podemos cumplir: sodio, potasio y magnesio. Y un 2x1 en todas nuestras cajas: compra una y llévate otra gratis hasta el 30/11.\n\nPara que sudes por un buen resultado, no por el precio.",
         "campaigns": [
@@ -342,21 +463,44 @@
         "adsets": [
           "TEST | BROAD | ES | 202611 - BLACK FRIDAY"
         ],
-        "spend": 17.74,
-        "impressions": 1528,
-        "clicks": 14,
-        "reach": 1328,
+        "spend": 20.44,
+        "impressions": 1944,
+        "clicks": 16,
+        "reach": 1554,
         "purchases": 0.0,
         "revenue": 0.0,
-        "ctr": 0.92,
-        "cpc": 1.27,
+        "ctr": 0.82,
+        "cpc": 1.28,
         "cpa": 0.0,
         "roas": 0.0
       },
       {
+        "creative_id": "1471843818474229",
+        "ad_name": "UGC ELLIN BYSELL 2 | 202611",
+        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t15.5256-10/904254805_29400989566199006_2404639209825886520_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=bHtxUnvBuhsQ7kNvwHjSdBG&_nc_oc=AdoKXxlnOL6HyAM5J5V9N_R1QHuy3_HmwAe6uBqHTcK4s7vQwgTTl6CVSOWNlCIyWgFYW9VT7EYFiEMSjDRwXgPt&_nc_zt=23&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=KlNxVGw-LtkF13oId0enMQ&_nc_tpa=Q5bMBQJTLZty4M6J38z6jUi-2EmV9K6-uNPr2qOEM09SYJvJwOXyrzO7_pxCkhXqkjGvnsWZHSP3kacd&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUH-wF-S7ADR8RK6UUwxzhAdsO2JEIHpVYqpiunnYPfZw&oe=6B15B902",
+        "title": "Hidratación de verdad para rendir mejor",
+        "body": "Mientras duermes pierdes agua y minerales, así que mi día empieza con un sobre de LIT.\n\nMedio litro de agua, un sobre y listo. ¡Además sabe a limón con un toque de sal! 😋 🍋\n\n500 mg de sodio, 150 mg de potasio y 60 mg de magnesio. Cero azúcar.",
+        "campaigns": [
+          "PERF AO COST CAP | PROSP | BROAD | ES | 202611"
+        ],
+        "adsets": [
+          "TEST | BROAD | ES | 202611 - UGC"
+        ],
+        "spend": 10.59,
+        "impressions": 653,
+        "clicks": 15,
+        "reach": 601,
+        "purchases": 1.0,
+        "revenue": 28.35,
+        "ctr": 2.3,
+        "cpc": 0.71,
+        "cpa": 10.59,
+        "roas": 2.68
+      },
+      {
         "creative_id": "1677182377111271",
         "ad_name": "IMG BF 2 | 202611",
-        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/46803437029393458?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQLRZmS78OA7ozb1nenQOS7e4KOqmnaBrlp0kQuJJd9zgEW0ic5FNeZ9tcmrQNeV78vhBBQA41XSTIdBT1NHjwomAZzLhCJlrck09NJYNpjf2ph8Z-tgFLVc1D6pPTMklpr4-rAND4_H6FkDE1x13LVo&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=EFVQAdLgMGMgiNIFdaVp1A&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQL-2qU6seEK3i8n1oj4ndsZysMkZBJ3lGgcfdiQ-umUkQKZEKF4JTLm7GwU-0e6phn0aKGyUJTr&_nc_enc=U3P3YRPgFkjsYHMPwDkQy74Bim8d8JwIJUj54FOaPacptjCEMfb1vUUccmWMb5giBayM9_D3gGVuy1Qdd_lMRo8VwiSGpqg6Ci0yllDDjYkOuEE&oh=06_Q3_FAbkN0_4wcxe4bND4rQDhMvW0kfXwdnaUEPQ-qMpw5Rmo&oe=6B10D003",
+        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/46803437029393458?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQLRZmS78OA7ozb1nenQOS7e4KOqmnaBrlp0kQuJJd9zgEW0ic5FNeZ9tcmrQNeV78vhBBQA41XSTIdBT1NHjwomAZzLhCJlrck09NJYNpjf2ph8Z-tgFLVc1D6pPTMklpr4-rAND4_H6FkDE1x13LVo&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=KlNxVGw-LtkF13oId0enMQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJ9VEWqdFe9mUEh-1YjKXhkf20L9h-En9H9HfQ3wS2mTlZZINdEr4WBkaQf4biOZ41EgpfYN2L3&_nc_enc=UxvqRv9uFogIvLaaEc5NreuQsbh98KVUfhXHFGbLD6jsvqZQGuJ_31KH5K74r1ILYOpTgwPFGkdk7WqkMkoeL9bEBzBoNnnSkwLJBgSz8EmSXtU&oh=06_Q3_FARHjQOBV3IDnN6OFlb8pTteavJk06VRYXUDYBuHs_N6R&oe=6B11B103",
         "title": "2x1 BLACK FRIDAY",
         "body": "Este Black Friday solo prometemos lo que podemos cumplir: sodio, potasio y magnesio. Y un 2x1 en todas nuestras cajas: compra una y llévate otra gratis hasta el 30/11.\n\nPara que sudes por un buen resultado, no por el precio.",
         "campaigns": [
@@ -365,21 +509,44 @@
         "adsets": [
           "TEST | BROAD | ES | 202611 - BLACK FRIDAY"
         ],
-        "spend": 6.21,
-        "impressions": 619,
-        "clicks": 6,
-        "reach": 552,
+        "spend": 7.69,
+        "impressions": 743,
+        "clicks": 7,
+        "reach": 662,
         "purchases": 0.0,
         "revenue": 0.0,
-        "ctr": 0.97,
-        "cpc": 1.03,
+        "ctr": 0.94,
+        "cpc": 1.1,
+        "cpa": 0.0,
+        "roas": 0.0
+      },
+      {
+        "creative_id": "1179695904811630",
+        "ad_name": "UGC TREND PAREJA | 202611",
+        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t15.5256-10/895823260_1962043021626523_5539498129689173164_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=cHl3gXL-Uw0Q7kNvwG_ySM5&_nc_oc=AdrW6uslPU35FLuIDhhodd7TNFsFbaC9OTgA3EwflXohyaARc_1m7hgywBW8SIfeVwnnz4zfm-a8l9R4_PaQx9oB&_nc_zt=23&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=KlNxVGw-LtkF13oId0enMQ&_nc_tpa=Q5bMBQK_JPnM3Krk9f-O-WfdSFrLjf817SjWmYJCWhEdk2ZJ98h6cRS1eEEoJUaH3hyRy4foyG0u7QDJ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQUtF25rdMQPLmOUQI78LQkMBHGed2vBUmNwvKSTvAEZdQ&oe=6B1596B4",
+        "title": "Hidratación de verdad para rendir mejor",
+        "body": "Lo único que tenemos en común en un día normal: LIT y la peli de después de cenar 🍿\n\nCada uno se lo toma cuando más lo necesita, para reponer los minerales que pierde al sudar.\n\n500 mg de sodio, 150 mg de potasio y 60 mg de magnesio. Cero azúcar.",
+        "campaigns": [
+          "PERF AO COST CAP | PROSP | BROAD | ES | 202611"
+        ],
+        "adsets": [
+          "TEST | BROAD | ES | 202611 - UGC"
+        ],
+        "spend": 7.31,
+        "impressions": 632,
+        "clicks": 14,
+        "reach": 563,
+        "purchases": 0.0,
+        "revenue": 0.0,
+        "ctr": 2.22,
+        "cpc": 0.52,
         "cpa": 0.0,
         "roas": 0.0
       },
       {
         "creative_id": "1156944906915469",
         "ad_name": "IMG BF 16 | 202611",
-        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/14181410261016589365?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQIP5EOZ-cObmi6jV78jTuWM7oGQrU9FmOHkA40vmV2uXLXyfcccIKr1Mn6CKIOEnTREcehbMNK13OcSWo4cln0wdmnfSb2sU5o9GNj6Emj3nbJ4z70SjR2akNcnDwg6C4deGqCYJQFOLNujThP2J0E_&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=EFVQAdLgMGMgiNIFdaVp1A&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJgk32-4exeF_PVUuKiClP2Z5ERQMhx-1dmwgxeplUbFTRDzIMJoG-LUSfUY-GGCHYgkKstef8E&_nc_enc=U8m-tBUbayRGrn4EBt2BaqFR4O0mg7lwTPJ63u0__oksmWC5zE2mjXyKZjdaHx3tYCU1JTTBlx-zp52jeUL68zrmTG7qYSRWR25gynYU8unF7GE&oh=06_Q3_FAbdtXnluPp9aZF6sDC8kY-qH6kSPlBmdnmc9-yS4UA6B&oe=6B10BCB6",
+        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/14181410261016589365?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQIP5EOZ-cObmi6jV78jTuWM7oGQrU9FmOHkA40vmV2uXLXyfcccIKr1Mn6CKIOEnTREcehbMNK13OcSWo4cln0wdmnfSb2sU5o9GNj6Emj3nbJ4z70SjR2akNcnDwg6C4deGqCYJQFOLNujThP2J0E_&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=KlNxVGw-LtkF13oId0enMQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQLeEZGu3jubxeSMWjqRnGI9kw_vGDeEWVdokGzdM_UXiTPl37NzijfEKjlPXqJC6fn0CxpLwaAE&_nc_enc=U0U62JCan5Q5RdUdw4GpdIofMgqmfG0TqWp5dFfLMFdpLJwS0JTVdGzC7ydefWFsIGIfT026ixhUFrraejDdNRrJyBabbFYjUbPHyqHc2-cr7i8&oh=06_Q3_FARc4eDdVAsJPmMb4esALK6Etpamm2pD3myCaHWKPZhRG&oe=6B119DB6",
         "title": "2x1 BLACK FRIDAY",
         "body": "Este Black Friday solo prometemos lo que podemos cumplir: sodio, potasio y magnesio. Y un 2x1 en todas nuestras cajas: compra una y llévate otra gratis hasta el 30/11.\n\nPara que sudes por un buen resultado, no por el precio.",
         "campaigns": [
@@ -400,32 +567,9 @@
         "roas": 0.0
       },
       {
-        "creative_id": "1451452290534914",
-        "ad_name": "IMG BF 4 | 202611",
-        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/7747956023374679386?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQLHcF05MItARMIU9urRnk-9bjgyaLYxx7J-g2QneloPvsse7obEf1r-wajreCnuBPIFmnhv6pcs9YtMKLfUgHjTB7VzlU_I1sy34W-23fLAF4JLcm5_w31lDL8NIcq0H2bXe2wASyDf9drT8QWzW-Q-&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=EFVQAdLgMGMgiNIFdaVp1A&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJUnmxYSTEtC3K-3On0D3so6ShISGirqiYnf4VtrW8Pu0MyFROPSbqBhKyvhOkV7HgliwagUB4U&_nc_enc=UwqUoUbBKHeiZtm0BNwWl6LWWzwjtkImgF2-uRFwbLclKeLYdlyvRAFXYHaIEHFzsTo0jnGF9rm6MfZtXNW-gmuuOckiw44Ef8pqSWS_MyvjnEk&oh=06_Q3_FAQDR8gX9mO319aUWHbwl-ZJxVjnT6OaOit0FETdW0wir&oe=6B10CA01",
-        "title": "2x1 BLACK FRIDAY",
-        "body": "Este Black Friday solo prometemos lo que podemos cumplir: sodio, potasio y magnesio. Y un 2x1 en todas nuestras cajas: compra una y llévate otra gratis hasta el 30/11.\n\nPara que sudes por un buen resultado, no por el precio.",
-        "campaigns": [
-          "PERF AO COST CAP | PROSP | BROAD | ES | 202611"
-        ],
-        "adsets": [
-          "TEST | BROAD | ES | 202611 - BLACK FRIDAY"
-        ],
-        "spend": 4.4,
-        "impressions": 302,
-        "clicks": 2,
-        "reach": 283,
-        "purchases": 0.0,
-        "revenue": 0.0,
-        "ctr": 0.66,
-        "cpc": 2.2,
-        "cpa": 0.0,
-        "roas": 0.0
-      },
-      {
         "creative_id": "1576381544520819",
         "ad_name": "IMG BF 7 | 202611",
-        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/17467930097641954256?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJz_UJmKuh3lYo016I7sXlPbPxvEZjAnbgMTk0tslPzkpboNCD7uEu3RdDJaNchKCsWqqgEjxTRCbQVBtMzpvyuQi479q0G4hOnaL-cWbWeTuJ8dSBIbw3uF6fkoK9-KomQXfGRFkFdqQeP2IkTSXox&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=EFVQAdLgMGMgiNIFdaVp1A&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKiS5x2Ukv1bVrcsTRHgNlpiYohvAs481U0npd2fll_s6K-VtDK_PM9KZpOtOzhqNoyuuFVaYH0&_nc_enc=U4Uuve_yIvMp_tXLYw5aXiryXDr6UZMeml8wNZOyKjA8Y9lic8wHyxJHKO-eG-IRiMrTKZmQPgBrvPA1iAD0ld1UzfNgyogkcpNwfGsxNWB_rW4&oh=06_Q3_FAet68IrH6mb_pg4aOMK3weyXeSzE-p1zE1TkOZ1LeN-b&oe=6B10B350",
+        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/17467930097641954256?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJz_UJmKuh3lYo016I7sXlPbPxvEZjAnbgMTk0tslPzkpboNCD7uEu3RdDJaNchKCsWqqgEjxTRCbQVBtMzpvyuQi479q0G4hOnaL-cWbWeTuJ8dSBIbw3uF6fkoK9-KomQXfGRFkFdqQeP2IkTSXox&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=KlNxVGw-LtkF13oId0enMQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJbyljL84k8RdwuF4FK2yf9eu5Wto5oJ2cJA7SICnCkSo1AsZ0OjsmSHWAQGRWEQcGCel1j2YHY&_nc_enc=UwmZOHMp-myyJyILw6EvvPqi7bnKm9FyukQSl9fXFaFHm6jo4_l24ZO9Zon5_EfX-STfx-GUN0c8CsQYR3M6u0V6EEW2dKcV_UCFcELngHfQueM&oh=06_Q3_FAcFmRtoIYkUxnZdTDuC2srKAq-w9fMexvaSLYDuq04Lx&oe=6B119450",
         "title": "2x1 BLACK FRIDAY",
         "body": "Este Black Friday solo prometemos lo que podemos cumplir: sodio, potasio y magnesio. Y un 2x1 en todas nuestras cajas: compra una y llévate otra gratis hasta el 30/11.\n\nPara que sudes por un buen resultado, no por el precio.",
         "campaigns": [
@@ -434,21 +578,21 @@
         "adsets": [
           "TEST | BROAD | ES | 202611 - BLACK FRIDAY"
         ],
-        "spend": 4.04,
-        "impressions": 207,
+        "spend": 5.78,
+        "impressions": 299,
         "clicks": 4,
-        "reach": 180,
+        "reach": 252,
         "purchases": 0.0,
         "revenue": 0.0,
-        "ctr": 1.93,
-        "cpc": 1.01,
+        "ctr": 1.34,
+        "cpc": 1.45,
         "cpa": 0.0,
         "roas": 0.0
       },
       {
         "creative_id": "1910568020356723",
         "ad_name": "IMG BF 13 | 202611",
-        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/11540370444775873713?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQLL6Bi1F1iX1Ib-AYjZVQztBq6vNGLKNg0YedH6w7zGq0tEYLgqq0MnAlCiVcr7n89-g4gXpsodQwG7o4ZxeZGDxTziallOfYNRNIRvc2VMf6SJ6WHmEW2jIhLg87pulWE4O2L8zhslbf-qJ7dCFnjy&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=EFVQAdLgMGMgiNIFdaVp1A&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKhNlzVp-6hpBvA7fQOdtTCMT6mlzhE2vshnLZ-deSmVNuLpORcGaUo7QuLWyWmRDrJP1IHpLsp&_nc_enc=U96LPNVOaUwUO7iFrzyedvySesUiE00VAlunqzCmSn3SRfbhwASs8jDnECdB5GX0pcjuM9gJ9-czB37OXkB1w684zKBossD_RNAGNExo2FFbsis&oh=06_Q3_FAd7bwGR3mfY7N4xcSvYIJwGd90pUOUwTcNYgo1ddHEe0&oe=6B10CC17",
+        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/11540370444775873713?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQLL6Bi1F1iX1Ib-AYjZVQztBq6vNGLKNg0YedH6w7zGq0tEYLgqq0MnAlCiVcr7n89-g4gXpsodQwG7o4ZxeZGDxTziallOfYNRNIRvc2VMf6SJ6WHmEW2jIhLg87pulWE4O2L8zhslbf-qJ7dCFnjy&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=KlNxVGw-LtkF13oId0enMQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQLDrjUMvE9RM1TWAungDskMEPcZ1XQOYyzRBK2yYSKd7iRk-fQ0dXWCrO8S7eBH7kvHqa_tZXgg&_nc_enc=U5sinRN6iMqgNDwL-lSodpb4NRHlSaFj2C0eL-JBo_Fjl6wGkonCNzMIDESqWl1t_7UFFA91QvjjCqiOh32UGVHgc4iBjZhEceS9OMK8ngf3vuk&oh=06_Q3_FAdRPVfVYbi-2XSYTCVdiDRcheU3_gXbAnWpjLI45nnj9&oe=6B11AD17",
         "title": "2x1 BLACK FRIDAY",
         "body": "Este Black Friday solo prometemos lo que podemos cumplir: sodio, potasio y magnesio. Y un 2x1 en todas nuestras cajas: compra una y llévate otra gratis hasta el 30/11.\n\nPara que sudes por un buen resultado, no por el precio.",
         "campaigns": [
@@ -457,21 +601,67 @@
         "adsets": [
           "TEST | BROAD | ES | 202611 - BLACK FRIDAY"
         ],
-        "spend": 4.01,
-        "impressions": 192,
+        "spend": 4.86,
+        "impressions": 224,
         "clicks": 0,
-        "reach": 180,
+        "reach": 208,
         "purchases": 0.0,
         "revenue": 0.0,
         "ctr": 0.0,
         "cpc": 0.0,
+        "cpa": 0.0,
+        "roas": 0.0
+      },
+      {
+        "creative_id": "1451452290534914",
+        "ad_name": "IMG BF 4 | 202611",
+        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/7747956023374679386?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQLHcF05MItARMIU9urRnk-9bjgyaLYxx7J-g2QneloPvsse7obEf1r-wajreCnuBPIFmnhv6pcs9YtMKLfUgHjTB7VzlU_I1sy34W-23fLAF4JLcm5_w31lDL8NIcq0H2bXe2wASyDf9drT8QWzW-Q-&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=KlNxVGw-LtkF13oId0enMQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQI7rwv47Sp-tTXiMVnCc0_7C-auIGYhXOMgpf-1z8L-U5HSCJ9WACYqqwYoiPntfM7qkvrnFLZX&_nc_enc=U3VOroZT8d8C9OSqg2G3JkabJu4c4TjsG-N9KdsDkwpfL08zqtNsK0sVUSSLQtctBjLgIp96O4wFB8r3A6_AVedtNLKHL0xUdftkIz6la5o7TQU&oh=06_Q3_FAR3ZjzUBKREcZd7m3kA03J429TGGMs4vgqYamsMt6Qoi&oe=6B11AB01",
+        "title": "2x1 BLACK FRIDAY",
+        "body": "Este Black Friday solo prometemos lo que podemos cumplir: sodio, potasio y magnesio. Y un 2x1 en todas nuestras cajas: compra una y llévate otra gratis hasta el 30/11.\n\nPara que sudes por un buen resultado, no por el precio.",
+        "campaigns": [
+          "PERF AO COST CAP | PROSP | BROAD | ES | 202611"
+        ],
+        "adsets": [
+          "TEST | BROAD | ES | 202611 - BLACK FRIDAY"
+        ],
+        "spend": 4.42,
+        "impressions": 303,
+        "clicks": 2,
+        "reach": 284,
+        "purchases": 0.0,
+        "revenue": 0.0,
+        "ctr": 0.66,
+        "cpc": 2.21,
+        "cpa": 0.0,
+        "roas": 0.0
+      },
+      {
+        "creative_id": "1113181198386722",
+        "ad_name": "UGC SANDRA FLORES | 202611",
+        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t15.5256-10/895750250_1539710441539483_3320538767523124755_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=stMMU0OEKpIQ7kNvwGTJ-da&_nc_oc=Adqvg6NK5jrd-SbCWizQnvpsXnaoS_LDiO9AOQW4sCUp1Slmb5P8xyNUOlOITSiwXo4RoimW0ZT34-1pUvvj0Abd&_nc_zt=23&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=KlNxVGw-LtkF13oId0enMQ&_nc_tpa=Q5bMBQK-f9fUHfaj8POPxMxM0sk69MUrfj4D3shxyoEQYeFe4D7YGzw8_wO_jhlqrogx21za73ipARf-&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQWu5Pl2KRhIkt4d3jBePUXPAIgDQW5CzcXwl9-fJH2mfQ&oe=6B15911F",
+        "title": "Hidratación de verdad para rendir mejor",
+        "body": "Entre el pádel, el gym y el día a día, con el sudor no solo pierdo agua: también sodio, potasio y magnesio.\n\nPor eso me tomo un sobre de LIT en 500 ml de agua, antes, durante o después de entrenar, para reponer lo que pierdo al sudar.\n\n500 mg de sodio, 150 mg de potasio y 60 mg de magnesio. Cero azúcar.",
+        "campaigns": [
+          "PERF AO COST CAP | PROSP | BROAD | ES | 202611"
+        ],
+        "adsets": [
+          "TEST | BROAD | ES | 202611 - UGC"
+        ],
+        "spend": 4.06,
+        "impressions": 309,
+        "clicks": 11,
+        "reach": 287,
+        "purchases": 0.0,
+        "revenue": 0.0,
+        "ctr": 3.56,
+        "cpc": 0.37,
         "cpa": 0.0,
         "roas": 0.0
       },
       {
         "creative_id": "1157827030477120",
         "ad_name": "IMG BF 20 | 202611",
-        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/5996104472962318009?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQITcn2DS3WRtmythB4AaTqR526ssGLG4oLT-m9KoxxZ2XHX93NpPWZzg9MDIuZ3UokFdUIl0VYvwAgv_OZIsLZvOtNexHEO-Osg1zNHPfOgGFOrqdKp7DpjE030zoSXIIkCdJO0rH3_rQUCdlo8h3f0&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=EFVQAdLgMGMgiNIFdaVp1A&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKRhRicSS2taO92MPnt-5fUtjiJsQR6IlCKIrLsLZnsbSIyXAGPLPRVQH7veuSMxzjNp0XXCjQV&_nc_enc=U76L6h7i1rW9nJKC03tlWCtvRhsaYBfCTEssuX9gDasgjGFQQy3RmWnytHBR552S9baDr0KqEjhm1FEWQnCwctjjOOlWLb3iz5sygWrHwkD7Y_k&oh=06_Q3_FAThKy7oPuLysWx7wzg6h0ccwKkQHFoZcJwQqS0V-bvlF&oe=6B10BB96",
+        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/5996104472962318009?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQITcn2DS3WRtmythB4AaTqR526ssGLG4oLT-m9KoxxZ2XHX93NpPWZzg9MDIuZ3UokFdUIl0VYvwAgv_OZIsLZvOtNexHEO-Osg1zNHPfOgGFOrqdKp7DpjE030zoSXIIkCdJO0rH3_rQUCdlo8h3f0&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=KlNxVGw-LtkF13oId0enMQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKVbx2R3yZh0EqeUC85JFdd3EA2RFGtRzDdM7uOpBVlTAqPdu6WXLechFAC9jtbeSc7YLXdbwqX&_nc_enc=U0qOt-9qEY_9eqXtgceY1mrOcvhrdRP-xyIlXkSIXjOkqQWvkEYG8ffMSn6rHqDa8k7CUQirRW88wNKRNOqeirDZpCv12KrrhAP9K2oOytbpm74&oh=06_Q3_FAW5XQC9ihm1-lpXyBTPLbtMYHe5i8JJ2RLmo1zegFtj6&oe=6B119C96",
         "title": "2x1 BLACK FRIDAY",
         "body": "Este Black Friday solo prometemos lo que podemos cumplir: sodio, potasio y magnesio. Y un 2x1 en todas nuestras cajas: compra una y llévate otra gratis hasta el 30/11.\n\nPara que sudes por un buen resultado, no por el precio.",
         "campaigns": [
@@ -480,10 +670,10 @@
         "adsets": [
           "TEST | BROAD | ES | 202611 - BLACK FRIDAY"
         ],
-        "spend": 3.15,
-        "impressions": 370,
+        "spend": 3.59,
+        "impressions": 424,
         "clicks": 0,
-        "reach": 316,
+        "reach": 357,
         "purchases": 0.0,
         "revenue": 0.0,
         "ctr": 0.0,
@@ -492,9 +682,78 @@
         "roas": 0.0
       },
       {
+        "creative_id": "1700315985096703",
+        "ad_name": "UGC INÉS MARCO 2 | 202611",
+        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t15.5256-10/897136905_1124529260184295_8889021375664743532_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=8eszhv4R83cQ7kNvwEcIEeY&_nc_oc=AdoBbikiOXOcIi5R7vMW9ULglxZ1kRtwwiskY5yIX3-M0PEuB-qDP9yypZEh9SvDjiQ_1o4yqhv9FApWAq08HaFa&_nc_zt=23&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=KlNxVGw-LtkF13oId0enMQ&_nc_tpa=Q5bMBQJeOsvC46oI4VC1sLuiYDeC_pZBkv2jwYiXF06o_LMPvaX3HnntAl43nugcI1Xn7JF5p6g-NvTq&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQX036KKwCfoFKYPqFE5yJeHLHd5DbMzA5dVz6F5TfAbWA&oe=6B159B3E",
+        "title": "Hidratación de verdad para rendir mejor",
+        "body": "¿Sabías que también tenemos suscripción? Recibes tus sobres en casa y te olvidas de hacer pedidos 🤯\n\nAdemás, te ahorras casi 10 € por caja y puedes modificar, saltar o cancelar cuando quieras.\n\n500 mg de sodio, 150 mg de potasio y 60 mg de magnesio. Cero azúcar.",
+        "campaigns": [
+          "PERF AO COST CAP | PROSP | BROAD | ES | 202611"
+        ],
+        "adsets": [
+          "TEST | BROAD | ES | 202611 - UGC"
+        ],
+        "spend": 3.32,
+        "impressions": 165,
+        "clicks": 12,
+        "reach": 146,
+        "purchases": 0.0,
+        "revenue": 0.0,
+        "ctr": 7.27,
+        "cpc": 0.28,
+        "cpa": 0.0,
+        "roas": 0.0
+      },
+      {
+        "creative_id": "1450808457251365",
+        "ad_name": "UGC SERGIO - CICLISMO | 202610",
+        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t15.5256-10/869183721_1097839133124030_8921688743162620184_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=sPah90X-6HUQ7kNvwH_3FZa&_nc_oc=Adq2POfjhzMd-x5LuA_0iEEHV3awcH7AZtEtt6yVwKXopFY-THpKqN-eIDeJPX__Wy7mWdIXvMUPyBRSw9tSgXUb&_nc_zt=23&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=KlNxVGw-LtkF13oId0enMQ&_nc_tpa=Q5bMBQJ__shsO8ij83wa4unAHVZU4bPjcQXgci_Z2sLwH5hnLu1hcJjUeSBRue3Sm_KJa4-WcAU7U-JH&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQWYcFEIoAvpJtg5nSjvoz3oi-i-9rrJPogBfrC8Uwwq0w&oe=6B1595DE",
+        "title": "Hidratación de verdad para rendir mejor",
+        "body": "Lo que cambió mis salidas largas 🚴‍♂️💛\nAunque bebas agua, el sudor se lleva sodio, potasio y magnesio. Si no los repones, la última subida se hace eterna. Yo los repongo con LIT.\n\n✅ 500 mg de sodio, 150 mg de potasio y 60 mg de magnesio\n✅ Cero azúcar y nada artificial\n✅ Un sobre en tu botella y listo\n\n¿Cómo suena tu última subida?",
+        "campaigns": [
+          "PERF AO COST CAP | PROSP | BROAD | ES | 202611"
+        ],
+        "adsets": [
+          "TEST | BROAD | ES | 202611 - UGC"
+        ],
+        "spend": 2.86,
+        "impressions": 208,
+        "clicks": 8,
+        "reach": 193,
+        "purchases": 0.0,
+        "revenue": 0.0,
+        "ctr": 3.85,
+        "cpc": 0.36,
+        "cpa": 0.0,
+        "roas": 0.0
+      },
+      {
         "creative_id": "965876519704474",
         "ad_name": "IMG BF 11 | 202611",
-        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/10662890922151250042?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJtZxHKSXgDzgwaU57sR4uOdDwzQs_HQYzp_I3CH0NHt5TxMDXwrqSeeMG2TcD6Exc9bqdpS5l0XVbz2otVOzDUszdUQKAwSVGqdV7oY0pL3HbDYTuI0phSj_db1FfkYponkd3KUXeAoVFTjcN_s2f3&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=EFVQAdLgMGMgiNIFdaVp1A&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJYqKh0OFRGjFFpAgeLhJHXc-kkfYY67kIn595aJqcJ2CsdCUdKcd1zszyG9uaduo2snFISN_0Z&_nc_enc=U7G5Fr8pv5FqbqpHhhvXFay8xqRC3fvA2-4rR2bLC1O4R3eObFw_G5wAEpMt4S16UULODoUU8JikdnY4jERJiYdJ6KBp2awDA7v2WWbtPd4qVvw&oh=06_Q3_FAU_M1ErLpGzP0v28Eo4yEx8mNWs_9TGMSISbSm6g8MQa&oe=6B10E187",
+        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/10662890922151250042?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQJtZxHKSXgDzgwaU57sR4uOdDwzQs_HQYzp_I3CH0NHt5TxMDXwrqSeeMG2TcD6Exc9bqdpS5l0XVbz2otVOzDUszdUQKAwSVGqdV7oY0pL3HbDYTuI0phSj_db1FfkYponkd3KUXeAoVFTjcN_s2f3&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=KlNxVGw-LtkF13oId0enMQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQIxsrdBAX0awrGrDOT1IdibsZehllqxk20C-c0d-KSYeip6AtkQwubynpRolSFcZteipg3epDaD&_nc_enc=U9gYF9rYlqOdn3lvSP9MFAIs7Yl2Z11SPfIFzS8lNIY__u8nuo1v378qXGnS__9z9yaGX_pHOVQ7QMUlhh1QJOVGhHBxN2m1zcyILxhMA7oxsbQ&oh=06_Q3_FAVYy63pITv4yqeq86Hz0aryQddSp_JD7bzqvBIMQYmUs&oe=6B11C287",
+        "title": "2x1 BLACK FRIDAY",
+        "body": "Este Black Friday solo prometemos lo que podemos cumplir: sodio, potasio y magnesio. Y un 2x1 en todas nuestras cajas: compra una y llévate otra gratis hasta el 30/11.\n\nPara que sudes por un buen resultado, no por el precio.",
+        "campaigns": [
+          "PERF AO COST CAP | PROSP | BROAD | ES | 202611"
+        ],
+        "adsets": [
+          "TEST | BROAD | ES | 202611 - BLACK FRIDAY"
+        ],
+        "spend": 2.4,
+        "impressions": 269,
+        "clicks": 5,
+        "reach": 231,
+        "purchases": 0.0,
+        "revenue": 0.0,
+        "ctr": 1.86,
+        "cpc": 0.48,
+        "cpa": 0.0,
+        "roas": 0.0
+      },
+      {
+        "creative_id": "3484941688372387",
+        "ad_name": "IMG BF 8 | 202611",
+        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/9789064846954350028?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQLQbFg6H0Ams3X1ArKqCUq1oHEO928QYF7yndoxk74E24hnFaTiTiOvgBIcA3hQlX5ze0tqIsxeAfcdBbDPt1L_KM4RyZai6vftkmYYu1gCa4Ryrjn8X7s-te76QTG4LJ2YMhLOJuUTpQlXWxsKvSgu&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=KlNxVGw-LtkF13oId0enMQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKPrPHVrF2pMMaJ68VabWcUqs2g_ypLNXkywbBYa78KnxAMyRdgxXKXPqp1XL7xz9nZrsFBVAPw&_nc_enc=UzqEvdyeGs6D6KynDt-hsFQCKQ2rpj3dA9Vtq9x5R0wVgSX7HRBpuBgEOZ6UfJHa9-HORL2p489aKtpauSKY-RtmmYY4G3-RJ4ldQBy7o2iUnqU&oh=06_Q3_FAdAsz9Xp6No0rt8JAxNB82TqJUFxVWZ71tj8eaz1FpIO&oe=6B11AD45",
         "title": "2x1 BLACK FRIDAY",
         "body": "Este Black Friday solo prometemos lo que podemos cumplir: sodio, potasio y magnesio. Y un 2x1 en todas nuestras cajas: compra una y llévate otra gratis hasta el 30/11.\n\nPara que sudes por un buen resultado, no por el precio.",
         "campaigns": [
@@ -504,43 +763,43 @@
           "TEST | BROAD | ES | 202611 - BLACK FRIDAY"
         ],
         "spend": 1.92,
-        "impressions": 236,
-        "clicks": 4,
-        "reach": 206,
+        "impressions": 213,
+        "clicks": 3,
+        "reach": 189,
         "purchases": 0.0,
         "revenue": 0.0,
-        "ctr": 1.69,
-        "cpc": 0.48,
+        "ctr": 1.41,
+        "cpc": 0.64,
         "cpa": 0.0,
         "roas": 0.0
       },
       {
-        "creative_id": "3484941688372387",
-        "ad_name": "IMG BF 8 | 202611",
-        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/9789064846954350028?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQLQbFg6H0Ams3X1ArKqCUq1oHEO928QYF7yndoxk74E24hnFaTiTiOvgBIcA3hQlX5ze0tqIsxeAfcdBbDPt1L_KM4RyZai6vftkmYYu1gCa4Ryrjn8X7s-te76QTG4LJ2YMhLOJuUTpQlXWxsKvSgu&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=EFVQAdLgMGMgiNIFdaVp1A&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQL5nMvQjVt_rMOo3bXoTuvVud7G5UqgT-AKgXIpGyHwXMdU-aILFCQ10iWsqn8y1b6EmVjL5HVJ&_nc_enc=U0AQmDS0-MQVlPsiGopewGlc0feL_BzOK8w-d695H2JMIPoe9U1z-YrUEBZuMwgM_vQ1BL72DaPPh8fvvoAWy_mg0M7W1KRYooK0lZCCGJSbnWE&oh=06_Q3_FAVUJQAaxGZYxbpA5nNVR81NVgaX-dm_Yt1Yh79O-TsfA&oe=6B10CC45",
-        "title": "2x1 BLACK FRIDAY",
-        "body": "Este Black Friday solo prometemos lo que podemos cumplir: sodio, potasio y magnesio. Y un 2x1 en todas nuestras cajas: compra una y llévate otra gratis hasta el 30/11.\n\nPara que sudes por un buen resultado, no por el precio.",
+        "creative_id": "3648147122029795",
+        "ad_name": "UGC KIKO 2 | 202611",
+        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t15.5256-10/904747027_1145041991370872_7036843551383012281_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=u1ANoDTQ_Z8Q7kNvwGRHMkZ&_nc_oc=AdoyFenXmqhtOMRuL-K4-FnqdFFmdkxmWWtqvlezoX4yupVpQGWpZ1xdGbihzaBS5lpcY3iPTD-Ch-bSmDlw8C3a&_nc_zt=23&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=KlNxVGw-LtkF13oId0enMQ&_nc_tpa=Q5bMBQJHUON-SNRKfzgFwr3Kkl_Y588Qj8A8OpqyVGoOxU-9qprQz1DcLsxXhD6NNtH7rPamZFGYctTS&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQU7lJ8atlm2lJuHq-I8JdJOO2S6fT1449lCXckaXuk9Jg&oe=6B15AD4D",
+        "title": "Hidratación de verdad para rendir mejor",
+        "body": "Escalando sudas más de lo que crees, y con el sudor también se van sodio, potasio y magnesio.\n\nLIT + agua + agitar y listo. Uno al día, cuando más lo necesites.\n\n500 mg de sodio, 150 mg de potasio y 60 mg de magnesio. Cero azúcar.",
         "campaigns": [
           "PERF AO COST CAP | PROSP | BROAD | ES | 202611"
         ],
         "adsets": [
-          "TEST | BROAD | ES | 202611 - BLACK FRIDAY"
+          "TEST | BROAD | ES | 202611 - UGC"
         ],
-        "spend": 1.57,
-        "impressions": 173,
-        "clicks": 2,
-        "reach": 153,
+        "spend": 1.83,
+        "impressions": 178,
+        "clicks": 4,
+        "reach": 163,
         "purchases": 0.0,
         "revenue": 0.0,
-        "ctr": 1.16,
-        "cpc": 0.79,
+        "ctr": 2.25,
+        "cpc": 0.46,
         "cpa": 0.0,
         "roas": 0.0
       },
       {
         "creative_id": "1678541514068473",
         "ad_name": "IMG BF 3 | 202611",
-        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/2861686878596491699?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQLJS8XyKz-EUCdLYQ3YQOHPS_AWqsD11oDI9I6rL0EhtQtDxZ29Ec9tE6xbeKUXe75LlCE6dYaGxSZQgBzhPUcysUn4es4-To2hU76-VoTXYwYM2-ZSC3xK9XB4Rir4i5xKcUOVvj3LzYV_jNdEGlcc&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=EFVQAdLgMGMgiNIFdaVp1A&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJ7uxR6IJRAmusfSkWeSyLNgToQaY52BP0UA2uPjr6Wor5XdWA8VODaQDMq1kToCr8kyGEw7Szh&_nc_enc=U3KshIJy0iZXXf95v3cemIlMsJjPUKGu5Lw7fxuLsvNiSvzNPfai6O4w5qPWqABnJYbsE42MdWR1dOXlBH1jJMX3oxcNVgQSFDEG-Cbpo2bywjQ&oh=06_Q3_FAWpJ-GQNFB4DhmyEsDbGSp-REv5GCGHyXlcW4ey8R0yP&oe=6B10D3D4",
+        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/2861686878596491699?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQLJS8XyKz-EUCdLYQ3YQOHPS_AWqsD11oDI9I6rL0EhtQtDxZ29Ec9tE6xbeKUXe75LlCE6dYaGxSZQgBzhPUcysUn4es4-To2hU76-VoTXYwYM2-ZSC3xK9XB4Rir4i5xKcUOVvj3LzYV_jNdEGlcc&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=KlNxVGw-LtkF13oId0enMQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQIJ2Z0-kIKyTDs_bESylWeMFKHztl_baIi9GMDTs5s27CtpCloE3OFZ0Pe5geErIB-lfSi5zh4a&_nc_enc=U2mtK1X20D6NQmn8iCj-YXNUU9uOIJZKan3edR5lDdQUyze3tmAJ2eglJfKACpKLkERIMDFtJgUSU7IMiX74InzwdYjq8vL7MyHJFSx1uMHiKLk&oh=06_Q3_FAb6OOUjye1u_U4ulLQ9U7rXVupbWBYDw7l_mv9iPLJHy&oe=6B11B4D4",
         "title": "2x1 BLACK FRIDAY",
         "body": "Este Black Friday solo prometemos lo que podemos cumplir: sodio, potasio y magnesio. Y un 2x1 en todas nuestras cajas: compra una y llévate otra gratis hasta el 30/11.\n\nPara que sudes por un buen resultado, no por el precio.",
         "campaigns": [
@@ -549,21 +808,21 @@
         "adsets": [
           "TEST | BROAD | ES | 202611 - BLACK FRIDAY"
         ],
-        "spend": 1.09,
-        "impressions": 141,
+        "spend": 1.4,
+        "impressions": 155,
         "clicks": 2,
-        "reach": 88,
+        "reach": 103,
         "purchases": 0.0,
         "revenue": 0.0,
-        "ctr": 1.42,
-        "cpc": 0.55,
+        "ctr": 1.29,
+        "cpc": 0.7,
         "cpa": 0.0,
         "roas": 0.0
       },
       {
         "creative_id": "3150956141915641",
         "ad_name": "IMG BF 9 | 202611",
-        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/11068884020574171232?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQL9n26UxMyY49pECYOL2F95g7sAPp4Cc5sd97h4zoFKRSvrcIbtcxehBHuCsbWEehQ4uHZKV2hdJS6BhPTAkY6towJH_Nf13dSLZnaqAwi7pNNHDRaBzODI-tUU1ue-RB5gIUkXx9ijOX3jQI_YQwmR&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=EFVQAdLgMGMgiNIFdaVp1A&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQJURCdfk80v0m8ZJT7vTYscDt8CFYljQMIRUeaIUGVRaClVJIf6DDUxlJH9Brgyae_9BkHY8Uz1&_nc_enc=UxaarUugOYnXPcQHteRTgjaQh5lGvlJS-oqusseCh1SN7uMHU7zgZAp8-n0Ls017NrPbj7SUpCprGdxjoBQINCbaFKSksc0tIx0pl97s7DEDeTY&oh=06_Q3_FAfcTQD9yvkiU4gGa-jAnFlCLCqTmC6U_OsL5fhotoA1g&oe=6B10C5B0",
+        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/11068884020574171232?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQL9n26UxMyY49pECYOL2F95g7sAPp4Cc5sd97h4zoFKRSvrcIbtcxehBHuCsbWEehQ4uHZKV2hdJS6BhPTAkY6towJH_Nf13dSLZnaqAwi7pNNHDRaBzODI-tUU1ue-RB5gIUkXx9ijOX3jQI_YQwmR&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=KlNxVGw-LtkF13oId0enMQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQI2S37RSxZ0hBaNOgzSxWCU6gUGMpB_ucJnb-nodfxDmoLjpVkqRzihV6j2BH11jJQ8EQhojLrs&_nc_enc=Uz9us1joQgk8NhltJnID2NCqYpTxfGyZJj6-op-wh8IaJw4K5-XNpsqcK-ciUsdN7WwoJCqh3NeZwjzBO63KmOZ-1-dMNgIwzkR0UyAghA0TzFU&oh=06_Q3_FAUp4foHi68GmDiROfLW9W6QbGMeEY06gbtQhgBCEJvdo&oe=6B11A6B0",
         "title": "2x1 BLACK FRIDAY",
         "body": "Este Black Friday solo prometemos lo que podemos cumplir: sodio, potasio y magnesio. Y un 2x1 en todas nuestras cajas: compra una y llévate otra gratis hasta el 30/11.\n\nPara que sudes por un buen resultado, no por el precio.",
         "campaigns": [
@@ -572,21 +831,21 @@
         "adsets": [
           "TEST | BROAD | ES | 202611 - BLACK FRIDAY"
         ],
-        "spend": 0.86,
-        "impressions": 120,
-        "clicks": 2,
-        "reach": 99,
+        "spend": 1.4,
+        "impressions": 169,
+        "clicks": 6,
+        "reach": 138,
         "purchases": 0.0,
         "revenue": 0.0,
-        "ctr": 1.67,
-        "cpc": 0.43,
+        "ctr": 3.55,
+        "cpc": 0.23,
         "cpa": 0.0,
         "roas": 0.0
       },
       {
         "creative_id": "1848502072935892",
         "ad_name": "IMG BF 10 | 202611",
-        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/8174817424946536480?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQLjnD7I5FMbIlQDe0lVrr9fEfIlo2gJKeXnIkUp3-b3CdUZvezxMn-thGVsn4g-4xNoUhFjfRPL2CDxjzPbuoH0mE-D99yb4slPWgTfKGrJ6jPOQp4AXkqPZZuoQfMvN6aWfxsRQ92TCWqTuwYMEaTf&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=EFVQAdLgMGMgiNIFdaVp1A&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQIlTztyPSD6vqxSF4vah--hLsHB4eor9tMAdcG3jfvqEHpVOrMwtJ3fNZe1LSx2en98OwCbqyPg&_nc_enc=Uy0aAA6dtPJWbDKbMJyT3uSvR2dRZtv7aUv8laTaYXkw0YpKLI2e_GUVestQg22TfvggKuL84JSUqcjIPRNFT_2r96O9zq8F1c218qET8VXE58U&oh=06_Q3_FAZqzw4qsXItclIU_DC2tWgyj1AOpTx2HEigOH65mJbaW&oe=6B10D7D2",
+        "thumbnail_url": "https://external-hel3-1.xx.fbcdn.net/emg1/v/t13/8174817424946536480?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQLjnD7I5FMbIlQDe0lVrr9fEfIlo2gJKeXnIkUp3-b3CdUZvezxMn-thGVsn4g-4xNoUhFjfRPL2CDxjzPbuoH0mE-D99yb4slPWgTfKGrJ6jPOQp4AXkqPZZuoQfMvN6aWfxsRQ92TCWqTuwYMEaTf&fb_obo=1&utld=facebook.com&_nc_sid=58080a&_nc_ht=external-hel3-1.xx.fbcdn.net&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ccb=18-1&_nc_gid=KlNxVGw-LtkF13oId0enMQ&edm=AAwGEdEEAAAA&_nc_zt=3&_nc_tpa=Q5bMBQKVHxxFgx3LBSJwd5eixpFieEpCo7yX_NLp_jg94QyfTCEXOqH-DsyUaimXam6Aep7dEaofuQmW&_nc_enc=U-U2J2G3fjaHGADpJi8NkqIBXo6NO3K33aut6DIi5Ukha8pwkX6lVAe-y1OoRpjJPT3H4zDBz2IFvC3CKuWU03wByxb_0E7c7OBDfrSQP6r-60U&oh=06_Q3_FAStEsJzNzqxSK5-de9s1RNmsbfXdIcrfwz4v-Rc67wfr&oe=6B11B8D2",
         "title": "2x1 BLACK FRIDAY",
         "body": "Este Black Friday solo prometemos lo que podemos cumplir: sodio, potasio y magnesio. Y un 2x1 en todas nuestras cajas: compra una y llévate otra gratis hasta el 30/11.\n\nPara que sudes por un buen resultado, no por el precio.",
         "campaigns": [
@@ -595,14 +854,37 @@
         "adsets": [
           "TEST | BROAD | ES | 202611 - BLACK FRIDAY"
         ],
-        "spend": 0.79,
-        "impressions": 95,
+        "spend": 0.94,
+        "impressions": 115,
         "clicks": 2,
-        "reach": 79,
+        "reach": 103,
         "purchases": 0.0,
         "revenue": 0.0,
-        "ctr": 2.11,
-        "cpc": 0.4,
+        "ctr": 1.74,
+        "cpc": 0.47,
+        "cpa": 0.0,
+        "roas": 0.0
+      },
+      {
+        "creative_id": "1155733013659859",
+        "ad_name": "UGC KIKO - GYM | 202610",
+        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t15.5256-10/868817592_1652524723174084_7718719568377471258_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=vwxxQyxcWf8Q7kNvwGp69Vk&_nc_oc=AdoyTWK9IHRq_WbFjBUTu_mzJYdoVHJpBrhP_28d2ivSu7jsApng8LU9hrzAefuRVzBpxLMvuiLjms9GjiZvf6d2&_nc_zt=23&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=KlNxVGw-LtkF13oId0enMQ&_nc_tpa=Q5bMBQIDnZ9e92ivySHhEKyOsWZenE2XRWuKIZ5WALToV-bB4YMT1R6Wk0cM6Pj7xW5GLiGYjzAD5Syl&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=5fad0e&_nc_sid=58080a&oh=00_AQVa6sQBopXvrER_bMMgVt6L8ywJ5WSixJwlmxOlgbTwAA&oe=6B159D35",
+        "title": "Hidratación de verdad para rendir mejor",
+        "body": "WTF es entrenar y beber solo agua. \nAl sudar pierdes sodio, potasio y magnesio, y el agua sola no los repone. Por eso cada serie termina igual: con LIT en la botella.\n\n✅ 500 mg sodio, 150 mg potasio y 60 mg magnesio\n✅ Cero azúcar y nada artificial\n✅ Un sobre en agua, agita y listo\n\nAsí llegas a la última serie. 💪",
+        "campaigns": [
+          "PERF AO COST CAP | PROSP | BROAD | ES | 202611"
+        ],
+        "adsets": [
+          "TEST | BROAD | ES | 202611 - UGC"
+        ],
+        "spend": 0.43,
+        "impressions": 35,
+        "clicks": 1,
+        "reach": 32,
+        "purchases": 0.0,
+        "revenue": 0.0,
+        "ctr": 2.86,
+        "cpc": 0.43,
         "cpa": 0.0,
         "roas": 0.0
       }
@@ -618,15 +900,15 @@
   },
   "klaviyo": {
     "totals": {
-      "revenue_total": 0.0,
+      "revenue_total": 24.34,
       "revenue_campaigns": 0.0,
-      "revenue_flows": 0.0,
-      "sends": 124,
-      "opens": 42,
-      "clicks": 4,
+      "revenue_flows": 24.34,
+      "sends": 269,
+      "opens": 118,
+      "clicks": 7,
       "unsubs": 0,
-      "open_rate": 33.87,
-      "click_rate": 3.23,
+      "open_rate": 43.87,
+      "click_rate": 2.6,
       "unsub_rate": 0.0
     },
     "daily": [
@@ -636,19 +918,26 @@
         "sends": 0,
         "opens": 0,
         "open_rate": 0.0
+      },
+      {
+        "date": "2026-12-02",
+        "revenue": 0.0,
+        "sends": 0,
+        "opens": 0,
+        "open_rate": 0.0
       }
     ],
     "flows": [
       {
-        "flow_id": "RVFpwE",
-        "name": "[SUSCRIPCIÓN] Email: Upselling pack 3+1",
+        "flow_id": "WfU5jq",
+        "name": "[ONE SHOT] Email: Encuesta de perfilado → Cupón 5 EUR",
         "status": "live",
-        "sends": 9,
-        "opens": 5,
+        "sends": 1,
+        "opens": 1,
         "clicks": 0,
         "unsubs": 0,
-        "revenue": 0.0,
-        "open_rate": 55.56,
+        "revenue": 24.34,
+        "open_rate": 100.0,
         "click_rate": 0.0,
         "unsub_rate": 0.0
       },
@@ -656,57 +945,44 @@
         "flow_id": "RE2Zq2",
         "name": "[SUSCRIPCIÓN] Email + WhatsApp: Renovación 48h (Botella)",
         "status": "live",
-        "sends": 23,
-        "opens": 9,
-        "clicks": 4,
+        "sends": 74,
+        "opens": 30,
+        "clicks": 6,
         "unsubs": 0,
         "revenue": 0.0,
-        "open_rate": 39.13,
-        "click_rate": 17.39,
+        "open_rate": 40.54,
+        "click_rate": 8.11,
+        "unsub_rate": 0.0
+      },
+      {
+        "flow_id": "VmPe3X",
+        "name": "[SUSCRIPCIÓN] Email: Reanudar envíos",
+        "status": "live",
+        "sends": 1,
+        "opens": 1,
+        "clicks": 1,
+        "unsubs": 0,
+        "revenue": 0.0,
+        "open_rate": 100.0,
+        "click_rate": 100.0,
         "unsub_rate": 0.0
       },
       {
         "flow_id": "WPWgym",
         "name": "[CAPTACIÓN] Email: Bienvenida · Primera compra",
         "status": "live",
-        "sends": 49,
-        "opens": 13,
+        "sends": 104,
+        "opens": 47,
         "clicks": 0,
         "unsubs": 0,
         "revenue": 0.0,
-        "open_rate": 26.53,
-        "click_rate": 0.0,
-        "unsub_rate": 0.0
-      },
-      {
-        "flow_id": "UQTRJ8",
-        "name": "[SUSCRIPCIÓN] Email + WhatsApp: Fallo de pago",
-        "status": "live",
-        "sends": 1,
-        "opens": 0,
-        "clicks": 0,
-        "unsubs": 0,
-        "revenue": 0.0,
-        "open_rate": 0.0,
+        "open_rate": 45.19,
         "click_rate": 0.0,
         "unsub_rate": 0.0
       },
       {
         "flow_id": "TL8hbE",
         "name": "[SUSCRIPCIÓN] Email: Cambio de plan",
-        "status": "live",
-        "sends": 7,
-        "opens": 3,
-        "clicks": 0,
-        "unsubs": 0,
-        "revenue": 0.0,
-        "open_rate": 42.86,
-        "click_rate": 0.0,
-        "unsub_rate": 0.0
-      },
-      {
-        "flow_id": "UAH3ug",
-        "name": "[SUSCRIPCIÓN] Email: Bienvenida · Comprador recurrente",
         "status": "live",
         "sends": 12,
         "opens": 5,
@@ -718,37 +994,50 @@
         "unsub_rate": 0.0
       },
       {
+        "flow_id": "UAH3ug",
+        "name": "[SUSCRIPCIÓN] Email: Bienvenida · Comprador recurrente",
+        "status": "live",
+        "sends": 12,
+        "opens": 7,
+        "clicks": 0,
+        "unsubs": 0,
+        "revenue": 0.0,
+        "open_rate": 58.33,
+        "click_rate": 0.0,
+        "unsub_rate": 0.0
+      },
+      {
         "flow_id": "VYhGtt",
         "name": "[SUSCRIPCIÓN] Email + WhatsApp: Cancelación y recuperación",
         "status": "live",
-        "sends": 9,
-        "opens": 2,
+        "sends": 22,
+        "opens": 11,
         "clicks": 0,
         "unsubs": 0,
         "revenue": 0.0,
-        "open_rate": 22.22,
+        "open_rate": 50.0,
         "click_rate": 0.0,
         "unsub_rate": 0.0
       },
       {
-        "flow_id": "V6HTh7",
-        "name": "[CAPTACIÓN] Email + WhatsApp: Checkout abandonado",
+        "flow_id": "RVFpwE",
+        "name": "[SUSCRIPCIÓN] Email: Upselling pack 3+1",
         "status": "live",
-        "sends": 8,
-        "opens": 0,
+        "sends": 16,
+        "opens": 8,
         "clicks": 0,
         "unsubs": 0,
         "revenue": 0.0,
-        "open_rate": 0.0,
+        "open_rate": 50.0,
         "click_rate": 0.0,
         "unsub_rate": 0.0
       },
       {
-        "flow_id": "UtLA9F",
-        "name": "[SUSCRIPCIÓN] Email: Cambio de sabor",
+        "flow_id": "S3v9WL",
+        "name": "[CAPTACIÓN] Email + WhatsApp: Producto visto",
         "status": "live",
-        "sends": 2,
-        "opens": 2,
+        "sends": 3,
+        "opens": 3,
         "clicks": 0,
         "unsubs": 0,
         "revenue": 0.0,
@@ -757,15 +1046,28 @@
         "unsub_rate": 0.0
       },
       {
-        "flow_id": "WAHv3J",
-        "name": "[SUSCRIPCIÓN] Email: Aviso de skip",
+        "flow_id": "UtLA9F",
+        "name": "[SUSCRIPCIÓN] Email: Cambio de sabor",
         "status": "live",
-        "sends": 2,
-        "opens": 1,
+        "sends": 3,
+        "opens": 2,
         "clicks": 0,
         "unsubs": 0,
         "revenue": 0.0,
-        "open_rate": 50.0,
+        "open_rate": 66.67,
+        "click_rate": 0.0,
+        "unsub_rate": 0.0
+      },
+      {
+        "flow_id": "WAHv3J",
+        "name": "[SUSCRIPCIÓN] Email: Aviso de skip",
+        "status": "live",
+        "sends": 5,
+        "opens": 2,
+        "clicks": 0,
+        "unsubs": 0,
+        "revenue": 0.0,
+        "open_rate": 40.0,
         "click_rate": 0.0,
         "unsub_rate": 0.0
       },
@@ -783,15 +1085,41 @@
         "unsub_rate": 0.0
       },
       {
-        "flow_id": "S3v9WL",
-        "name": "[CAPTACIÓN] Email + WhatsApp: Producto visto",
+        "flow_id": "UQTRJ8",
+        "name": "[SUSCRIPCIÓN] Email + WhatsApp: Fallo de pago",
         "status": "live",
         "sends": 1,
-        "opens": 1,
+        "opens": 0,
         "clicks": 0,
         "unsubs": 0,
         "revenue": 0.0,
-        "open_rate": 100.0,
+        "open_rate": 0.0,
+        "click_rate": 0.0,
+        "unsub_rate": 0.0
+      },
+      {
+        "flow_id": "V6HTh7",
+        "name": "[CAPTACIÓN] Email + WhatsApp: Checkout abandonado",
+        "status": "live",
+        "sends": 13,
+        "opens": 0,
+        "clicks": 0,
+        "unsubs": 0,
+        "revenue": 0.0,
+        "open_rate": 0.0,
+        "click_rate": 0.0,
+        "unsub_rate": 0.0
+      },
+      {
+        "flow_id": "SQBdjY",
+        "name": "[SUSCRIPCIÓN] Email: Cambio de dirección",
+        "status": "live",
+        "sends": 1,
+        "opens": 0,
+        "clicks": 0,
+        "unsubs": 0,
+        "revenue": 0.0,
+        "open_rate": 0.0,
         "click_rate": 0.0,
         "unsub_rate": 0.0
       }
@@ -800,55 +1128,80 @@
   },
   "shopify": {
     "totals": {
-      "orders": 26,
-      "revenue": 975.24,
+      "orders": 45,
+      "revenue": 1582.27,
       "refunds": 0.0,
-      "net_revenue": 975.24,
-      "aov": 37.51,
-      "new_customers": 11,
-      "returning_customers": 15,
-      "subscription_orders": 17,
-      "onetime_orders": 9,
-      "subscription_revenue": 635.04,
-      "onetime_revenue": 340.2,
-      "subscription_pct": 65.38,
-      "returning_pct": 57.69,
+      "net_revenue": 1582.27,
+      "aov": 35.16,
+      "new_customers": 21,
+      "returning_customers": 24,
+      "subscription_orders": 32,
+      "onetime_orders": 13,
+      "subscription_revenue": 1090.87,
+      "onetime_revenue": 491.4,
+      "subscription_pct": 71.11,
+      "returning_pct": 53.33,
       "refund_rate": 0.0
     },
     "daily": [
       {
         "date": "2026-12-01",
-        "orders": 24,
-        "revenue": 909.09,
+        "orders": 41,
+        "revenue": 1463.43,
         "refunds": 0.0,
-        "aov": 37.88,
-        "new": 9,
-        "returning": 15,
-        "subscription_orders": 16,
-        "onetime_orders": 8
+        "aov": 35.69,
+        "new": 17,
+        "returning": 24,
+        "subscription_orders": 29,
+        "onetime_orders": 12
+      },
+      {
+        "date": "2026-12-02",
+        "orders": 2,
+        "revenue": 52.69,
+        "refunds": 0.0,
+        "aov": 26.34,
+        "new": 2,
+        "returning": 0,
+        "subscription_orders": 2,
+        "onetime_orders": 0
       }
     ],
     "products": [
       {
         "product_id": "gid://shopify/Product/16182160523613",
         "title": "LIT Daily Hydration: Salty Lemon - Compra única",
-        "orders": 15,
-        "units": 15,
-        "revenue": 567.0
+        "orders": 22,
+        "units": 22,
+        "revenue": 831.6
       },
       {
         "product_id": "gid://shopify/Product/16008517550429",
         "title": "LIT Daily Hydration: Salty Lemon",
-        "orders": 11,
-        "units": 11,
-        "revenue": 408.24
+        "orders": 22,
+        "units": 22,
+        "revenue": 759.67
       },
       {
         "product_id": "gid://shopify/Product/16272452813149",
         "title": "LIT Daily Hydration: Watermelon - Compra única",
-        "orders": 5,
-        "units": 5,
-        "revenue": 189.0
+        "orders": 10,
+        "units": 10,
+        "revenue": 378.0
+      },
+      {
+        "product_id": "gid://shopify/Product/16272460022109",
+        "title": "LIT Daily Hydration: Peach - Compra única",
+        "orders": 4,
+        "units": 4,
+        "revenue": 151.2
+      },
+      {
+        "product_id": "gid://shopify/Product/16272445112669",
+        "title": "LIT Daily Hydration: Watermelon",
+        "orders": 4,
+        "units": 4,
+        "revenue": 113.4
       },
       {
         "product_id": "gid://shopify/Product/16386839478621",
@@ -865,20 +1218,6 @@
         "revenue": 113.4
       },
       {
-        "product_id": "gid://shopify/Product/16272460022109",
-        "title": "LIT Daily Hydration: Peach - Compra única",
-        "orders": 3,
-        "units": 3,
-        "revenue": 113.4
-      },
-      {
-        "product_id": "gid://shopify/Product/16272445112669",
-        "title": "LIT Daily Hydration: Watermelon",
-        "orders": 3,
-        "units": 3,
-        "revenue": 85.05
-      },
-      {
         "product_id": "gid://shopify/Product/16386839445853",
         "title": "LIT Hydration Pack: 3 cajas + 1 caja extra gratis",
         "orders": 1,
@@ -888,39 +1227,39 @@
       {
         "product_id": "gid://shopify/Product/16272462053725",
         "title": "LIT Daily Hydration: Raw",
-        "orders": 1,
-        "units": 1,
-        "revenue": 28.35
+        "orders": 3,
+        "units": 3,
+        "revenue": 85.05
       },
       {
         "product_id": "gid://shopify/Product/16272456188253",
         "title": "LIT Daily Hydration: Peach",
-        "orders": 1,
-        "units": 1,
-        "revenue": 28.35
+        "orders": 2,
+        "units": 2,
+        "revenue": 56.7
       }
     ],
     "breakdowns": {
       "new_vs_returning": [
         {
           "bucket": "new",
-          "orders": 11
+          "orders": 21
         },
         {
           "bucket": "returning",
-          "orders": 15
+          "orders": 24
         }
       ],
       "subscription_vs_onetime": [
         {
           "bucket": "subscription",
-          "orders": 17,
-          "revenue": 635.04
+          "orders": 32,
+          "revenue": 1090.87
         },
         {
           "bucket": "onetime",
-          "orders": 9,
-          "revenue": 340.2
+          "orders": 13,
+          "revenue": 491.4
         }
       ]
     }
@@ -938,6 +1277,12 @@
     "daily": [
       {
         "date": "2026-12-01",
+        "orders": 0,
+        "revenue": 0.0,
+        "paid": 0.0
+      },
+      {
+        "date": "2026-12-02",
         "orders": 0,
         "revenue": 0.0,
         "paid": 0.0
@@ -981,6 +1326,12 @@
     "daily": [
       {
         "date": "2026-12-01",
+        "orders": 0,
+        "revenue": 0.0,
+        "commission": 0.0
+      },
+      {
+        "date": "2026-12-02",
         "orders": 0,
         "revenue": 0.0,
         "commission": 0.0
