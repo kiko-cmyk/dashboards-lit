@@ -1,153 +1,181 @@
 {
   "month": "2027-01",
-  "generated_at": "2027-01-01T16:00:12.230505+00:00",
+  "generated_at": "2027-01-02T08:00:13.646280+00:00",
   "meta": {
     "totals": {
-      "spend": 442.96,
-      "impressions": 22945,
-      "clicks": 488,
-      "reach": 13027,
-      "purchases": 3.0,
-      "revenue": 151.2,
-      "ctr": 2.13,
-      "cpc": 0.91,
-      "cpm": 19.31,
-      "cpa": 147.65,
-      "roas": 0.34
+      "spend": 927.32,
+      "impressions": 53212,
+      "clicks": 1226,
+      "reach": 27663,
+      "purchases": 13.0,
+      "revenue": 803.25,
+      "ctr": 2.3,
+      "cpc": 0.76,
+      "cpm": 17.43,
+      "cpa": 71.33,
+      "roas": 0.87
     },
     "daily": [
       {
         "date": "2027-01-01",
-        "spend": 442.96,
-        "impressions": 22945,
-        "clicks": 488,
-        "reach": 13027,
-        "purchases": 3.0,
-        "revenue": 151.2,
-        "ctr": 2.13,
-        "cpc": 0.91,
-        "cpm": 19.31,
-        "cpa": 147.65,
-        "roas": 0.34
+        "spend": 800.59,
+        "impressions": 47014,
+        "clicks": 1030,
+        "reach": 24585,
+        "purchases": 11.0,
+        "revenue": 727.65,
+        "ctr": 2.19,
+        "cpc": 0.78,
+        "cpm": 17.03,
+        "cpa": 72.78,
+        "roas": 0.91
+      },
+      {
+        "date": "2027-01-02",
+        "spend": 126.73,
+        "impressions": 6198,
+        "clicks": 196,
+        "reach": 4915,
+        "purchases": 2.0,
+        "revenue": 75.6,
+        "ctr": 3.16,
+        "cpc": 0.65,
+        "cpm": 20.45,
+        "cpa": 63.37,
+        "roas": 0.6
       }
     ],
     "campaigns": [
       {
         "campaign": "PERF AO COST CAP | PROSP | BROAD | ES | 202612",
-        "spend": 442.96,
-        "impressions": 22945,
-        "clicks": 488,
-        "reach": 12827,
-        "purchases": 3.0,
-        "revenue": 151.2,
-        "ctr": 2.13,
-        "cpc": 0.91,
-        "cpm": 19.31,
-        "cpa": 147.65,
-        "roas": 0.34
+        "spend": 927.32,
+        "impressions": 53212,
+        "clicks": 1226,
+        "reach": 27663,
+        "purchases": 13.0,
+        "revenue": 803.25,
+        "ctr": 2.3,
+        "cpc": 0.76,
+        "cpm": 17.43,
+        "cpa": 71.33,
+        "roas": 0.87
       }
     ],
     "adsets": [
       {
         "campaign": "PERF AO COST CAP | PROSP | BROAD | ES | 202612",
         "adset": "TEST | BROAD | ES | 202612 - OTROS",
-        "spend": 14.13,
-        "impressions": 1405,
-        "clicks": 22,
-        "reach": 810,
+        "spend": 29.75,
+        "impressions": 3720,
+        "clicks": 94,
+        "reach": 1775,
         "purchases": 0.0,
         "revenue": 0.0,
-        "ctr": 1.57,
-        "cpc": 0.64,
-        "cpm": 10.06,
+        "ctr": 2.53,
+        "cpc": 0.32,
+        "cpm": 8.0,
         "cpa": 0.0,
         "roas": 0.0
       },
       {
         "campaign": "PERF AO COST CAP | PROSP | BROAD | ES | 202612",
         "adset": "TEST | BROAD | ES | 202612 - WINTER PACK",
-        "spend": 396.15,
-        "impressions": 18618,
-        "clicks": 433,
-        "reach": 11930,
-        "purchases": 3.0,
-        "revenue": 151.2,
-        "ctr": 2.33,
-        "cpc": 0.91,
-        "cpm": 21.28,
-        "cpa": 132.05,
-        "roas": 0.38
+        "spend": 805.95,
+        "impressions": 40860,
+        "clicks": 1019,
+        "reach": 25096,
+        "purchases": 10.0,
+        "revenue": 538.65,
+        "ctr": 2.49,
+        "cpc": 0.79,
+        "cpm": 19.72,
+        "cpa": 80.59,
+        "roas": 0.67
       },
       {
         "campaign": "PERF AO COST CAP | PROSP | BROAD | ES | 202612",
         "adset": "TEST | BROAD | ES | 202612 - PACK REGALO",
-        "spend": 32.68,
-        "impressions": 2922,
-        "clicks": 33,
-        "reach": 1862,
-        "purchases": 0.0,
-        "revenue": 0.0,
-        "ctr": 1.13,
-        "cpc": 0.99,
-        "cpm": 11.18,
-        "cpa": 0.0,
-        "roas": 0.0
+        "spend": 91.41,
+        "impressions": 8613,
+        "clicks": 110,
+        "reach": 4763,
+        "purchases": 3.0,
+        "revenue": 264.6,
+        "ctr": 1.28,
+        "cpc": 0.83,
+        "cpm": 10.61,
+        "cpa": 30.47,
+        "roas": 2.89
       }
     ],
     "platforms": [
       {
         "platform": "audience_network",
-        "spend": 10.02,
-        "impressions": 1215,
-        "clicks": 91,
-        "reach": 273,
+        "spend": 19.89,
+        "impressions": 3109,
+        "clicks": 248,
+        "reach": 515,
+        "purchases": 2.0,
+        "revenue": 226.8,
+        "ctr": 7.98,
+        "cpc": 0.08,
+        "cpm": 6.4,
+        "cpa": 9.94,
+        "roas": 11.4
+      },
+      {
+        "platform": "facebook",
+        "spend": 141.04,
+        "impressions": 9561,
+        "clicks": 290,
+        "reach": 5837,
+        "purchases": 3.0,
+        "revenue": 113.4,
+        "ctr": 3.03,
+        "cpc": 0.49,
+        "cpm": 14.75,
+        "cpa": 47.01,
+        "roas": 0.8
+      },
+      {
+        "platform": "instagram",
+        "spend": 765.24,
+        "impressions": 40413,
+        "clicks": 682,
+        "reach": 22613,
+        "purchases": 8.0,
+        "revenue": 463.05,
+        "ctr": 1.69,
+        "cpc": 1.12,
+        "cpm": 18.94,
+        "cpa": 95.66,
+        "roas": 0.61
+      },
+      {
+        "platform": "threads",
+        "spend": 1.15,
+        "impressions": 129,
+        "clicks": 6,
+        "reach": 120,
         "purchases": 0.0,
         "revenue": 0.0,
-        "ctr": 7.49,
-        "cpc": 0.11,
-        "cpm": 8.25,
+        "ctr": 4.65,
+        "cpc": 0.19,
+        "cpm": 8.89,
         "cpa": 0.0,
         "roas": 0.0
       },
       {
-        "platform": "facebook",
-        "spend": 62.91,
-        "impressions": 3888,
-        "clicks": 95,
-        "reach": 2492,
-        "purchases": 1.0,
-        "revenue": 37.8,
-        "ctr": 2.44,
-        "cpc": 0.66,
-        "cpm": 16.18,
-        "cpa": 62.91,
-        "roas": 0.6
-      },
-      {
-        "platform": "instagram",
-        "spend": 369.34,
-        "impressions": 17772,
-        "clicks": 299,
-        "reach": 10624,
-        "purchases": 2.0,
-        "revenue": 113.4,
-        "ctr": 1.68,
-        "cpc": 1.24,
-        "cpm": 20.78,
-        "cpa": 184.67,
-        "roas": 0.31
-      },
-      {
-        "platform": "threads",
-        "spend": 0.69,
-        "impressions": 70,
-        "clicks": 3,
-        "reach": 65,
+        "platform": "unknown",
+        "spend": 0.0,
+        "impressions": 0,
+        "clicks": 0,
+        "reach": 0,
         "purchases": 0.0,
         "revenue": 0.0,
-        "ctr": 4.29,
-        "cpc": 0.23,
-        "cpm": 9.79,
+        "ctr": 0.0,
+        "cpc": 0.0,
+        "cpm": 0.0,
         "cpa": 0.0,
         "roas": 0.0
       }
@@ -156,7 +184,7 @@
       {
         "creative_id": "2080897622556718",
         "ad_name": "VID_WINTERPACK_01_DIC26",
-        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t15.5256-10/980980201_1324291243207303_5091653423056041309_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=5i0PCjLYrUoQ7kNvwFSbyUh&_nc_oc=AdpjCNww7TrSwGWsVELjkqY9lfRO5MZ2eIjs2iTZuUiGwXgDuNLtf5_WUBKznSnFa391RHInoL4y303JVdxfymYf&_nc_zt=23&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=yd3J99uDl1kfLxVqcClMXw&_nc_tpa=Q5bMBQKcpP1v15JUFN8BIM88f6xUmY0UDOtPCGjvLrFVGyXeYVpNAxe2XrpQrh8kvOXDc0u3cEOLgi3M&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=d2b52d&_nc_sid=58080a&oh=00_AQbN7mvg0-6wo7m7qs4Du_i93N_-NQsV2HlsGfibMQs4iQ&oe=6B3D88CA",
+        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t15.5256-10/980980201_1324291243207303_5091653423056041309_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=5i0PCjLYrUoQ7kNvwFSbyUh&_nc_oc=AdpjCNww7TrSwGWsVELjkqY9lfRO5MZ2eIjs2iTZuUiGwXgDuNLtf5_WUBKznSnFa391RHInoL4y303JVdxfymYf&_nc_zt=23&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=QBs8fZLs7V5qcLyiu9RIaw&_nc_tpa=Q5bMBQLyRKfnkWr02_wTXXPUmgGL_MvlAyWxhc6T8CJWyJvD_XYs77V5_jFNwedcpajy7lJKkz-K1aEw&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=d2b52d&_nc_sid=58080a&oh=00_AQZ4Jw0eC0dk36SQD81fd3liiJ3qmQ0RRzKappBFYcADkg&oe=6B3E69CA",
         "title": "Electrolitos sabor chocolate",
         "body": "Descubre nuestro nuevo sabor: chocolate y minerales sin azúcar para tomar en agua o leche caliente.\n\n500 mg de sodio, 150 mg de potasio y 60 mg de magnesio. Cero azúcar. Solo este invierno.\n\nWinter Pack: una caja de LIT Chocolate (30 sobres) con calcetines LIT de regalo.",
         "campaigns": [
@@ -165,44 +193,21 @@
         "adsets": [
           "TEST | BROAD | ES | 202612 - WINTER PACK"
         ],
-        "spend": 181.98,
-        "impressions": 6723,
-        "clicks": 208,
-        "reach": 5789,
-        "purchases": 2.0,
-        "revenue": 122.85,
-        "ctr": 3.09,
-        "cpc": 0.87,
-        "cpa": 90.99,
-        "roas": 0.68
-      },
-      {
-        "creative_id": "1887997652207033",
-        "ad_name": "IMG_WINTERPACK_TURRON_05_DIC26",
-        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/972227779_122134335249247845_6688757254798213569_n.png?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=FWTU05PbAlQQ7kNvwGryZpP&_nc_oc=Adozct5TZvKnNQwWiXuZK3HWe7dW-Bn_e3TVVi_2LNPPw8chh2-tK2MfRHS-7QrXqztaIEZn-1dlOcROTCWmwudC&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=yd3J99uDl1kfLxVqcClMXw&_nc_tpa=Q5bMBQJaAMKsfWGcwTQKT2Z-siPIKeDXdm9UCE4Dam7duLudcNkBlT__UndsAMQaoNIWtsOvJMYy-YxW&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQZDcqaGyJcl-8T9jxB7JJyoYwQdR7ZEeaX3xQOj5oQMhQ&oe=6B3DABD8",
-        "title": null,
-        "body": null,
-        "campaigns": [
-          "PERF AO COST CAP | PROSP | BROAD | ES | 202612"
-        ],
-        "adsets": [
-          "TEST | BROAD | ES | 202612 - WINTER PACK"
-        ],
-        "spend": 106.09,
-        "impressions": 6377,
-        "clicks": 125,
-        "reach": 5043,
-        "purchases": 1.0,
-        "revenue": 28.35,
-        "ctr": 1.96,
-        "cpc": 0.85,
-        "cpa": 106.09,
-        "roas": 0.27
+        "spend": 322.18,
+        "impressions": 12707,
+        "clicks": 415,
+        "reach": 10370,
+        "purchases": 4.0,
+        "revenue": 198.45,
+        "ctr": 3.27,
+        "cpc": 0.78,
+        "cpa": 80.55,
+        "roas": 0.62
       },
       {
         "creative_id": "1498239345748698",
         "ad_name": "VID_HOTCHOCOLATE_SHHH_23S_DIC26",
-        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t15.5256-10/980835935_1512577271057842_8264706483036472917_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=RAVTROptXwgQ7kNvwEXNcii&_nc_oc=AdpN0c6sadfH0J8hnTp5PCHhu7DfKJYj5CisSD_SXGx-t3TZIttn4Ogj15rxOenxTZDAlI5ixU44rBPx1IEVJQHM&_nc_zt=23&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=yd3J99uDl1kfLxVqcClMXw&_nc_tpa=Q5bMBQJJFqlAywJX1D1Jezv3-AATW20Z1pNGnygqs6u9EM6ZS0PWwcjX0r-u_lTITLV6duxcBeUK7-06&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=d2b52d&_nc_sid=58080a&oh=00_AQZuY6U0U4QMqX_f0pj90mWFlfua7i_Y0czuwzxznKy6nw&oe=6B3DAE80",
+        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t15.5256-10/980835935_1512577271057842_8264706483036472917_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=RAVTROptXwgQ7kNvwEXNcii&_nc_oc=AdpN0c6sadfH0J8hnTp5PCHhu7DfKJYj5CisSD_SXGx-t3TZIttn4Ogj15rxOenxTZDAlI5ixU44rBPx1IEVJQHM&_nc_zt=23&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=QBs8fZLs7V5qcLyiu9RIaw&_nc_tpa=Q5bMBQJMEZgN91e3DYlgK7X2wgpYyW6z-UBdszRiybfMKCsX40K76NiS_CMHJ0BAQZnl5ehzqPXziHDN&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=d2b52d&_nc_sid=58080a&oh=00_AQbhP52_HOhCMprivkkoDQA4dTAQRUIQeEpOLbhnwXeZvQ&oe=6B3E8F80",
         "title": "Electrolitos para tomar en silencio",
         "body": "Shhh. Como oigan el sobre, se despiertan todos. Menos mal que la caja trae 30.\n\nLIT Chocolate son electrolitos sabor chocolate, para tomar en agua o leche caliente y solo este invierno. 500 mg de sodio, 150 mg de potasio y 60 mg de magnesio. Cero azúcar.\n\nWinter Pack: una caja de LIT Chocolate (30 sobres) con calcetines LIT de regalo.",
         "campaigns": [
@@ -211,21 +216,21 @@
         "adsets": [
           "TEST | BROAD | ES | 202612 - WINTER PACK"
         ],
-        "spend": 45.07,
-        "impressions": 2175,
-        "clicks": 49,
-        "reach": 1801,
-        "purchases": 0.0,
-        "revenue": 0.0,
-        "ctr": 2.25,
-        "cpc": 0.92,
-        "cpa": 0.0,
-        "roas": 0.0
+        "spend": 210.53,
+        "impressions": 11578,
+        "clicks": 255,
+        "reach": 9328,
+        "purchases": 3.0,
+        "revenue": 113.4,
+        "ctr": 2.2,
+        "cpc": 0.83,
+        "cpa": 70.18,
+        "roas": 0.54
       },
       {
-        "creative_id": "1870922100617111",
-        "ad_name": "IMG_WINTERPACK_CASTIGO_07_DIC26",
-        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/969449733_122134335393247845_4280140160364555401_n.png?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=6SzmSNNP500Q7kNvwFa2FFi&_nc_oc=AdpHaQi8s5NMRoUx27azU_zJ0aBOnCZu90WguD4w979wcYkhY6MRIIElXfVUcm1ybelUJr5RWBEDeTQLwmYRqH74&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=yd3J99uDl1kfLxVqcClMXw&_nc_tpa=Q5bMBQKokqiLwSQijpSQk8z8NSs26oR-C__Hni0sZiigej35UTxorJtnBGyau6K3-6p27M02uj295cbL&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQaoNknUicEjJNs_0EjWV97l6Vg3aD8YSeS4Ag4KnSy81g&oe=6B3D867F",
+        "creative_id": "1887997652207033",
+        "ad_name": "IMG_WINTERPACK_TURRON_05_DIC26",
+        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/972227779_122134335249247845_6688757254798213569_n.png?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=FWTU05PbAlQQ7kNvwGryZpP&_nc_oc=Adozct5TZvKnNQwWiXuZK3HWe7dW-Bn_e3TVVi_2LNPPw8chh2-tK2MfRHS-7QrXqztaIEZn-1dlOcROTCWmwudC&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=QBs8fZLs7V5qcLyiu9RIaw&_nc_tpa=Q5bMBQIqIY9rQERifO1P2qqtO2rk7HCecge-_k1brnH3J7YoeCFbqPrQqU5RzwxsoL0KQ7Me7p31mY56&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQYTweRQqWjDoOBXxIfw9IuXE_CL0N4rYORfG01uIREsfw&oe=6B3E8CD8",
         "title": null,
         "body": null,
         "campaigns": [
@@ -234,21 +239,21 @@
         "adsets": [
           "TEST | BROAD | ES | 202612 - WINTER PACK"
         ],
-        "spend": 42.17,
-        "impressions": 2044,
-        "clicks": 37,
-        "reach": 1828,
-        "purchases": 0.0,
-        "revenue": 0.0,
-        "ctr": 1.81,
-        "cpc": 1.14,
-        "cpa": 0.0,
-        "roas": 0.0
+        "spend": 171.3,
+        "impressions": 10784,
+        "clicks": 230,
+        "reach": 8225,
+        "purchases": 3.0,
+        "revenue": 226.8,
+        "ctr": 2.13,
+        "cpc": 0.74,
+        "cpa": 57.1,
+        "roas": 1.32
       },
       {
         "creative_id": "1576241815562094",
         "ad_name": "IMG_LOFI_OFERTA_CHOCOLATE_07_DIC26",
-        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/976919157_122134389855247845_2537991143747923783_n.png?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=9XHOYHK2xh0Q7kNvwHYMJpr&_nc_oc=AdpjRpjRzK9BLy4opnn7o3LypnTGapmu9TLAc_kJhAHz95L69AuosiKH4ro2KxnUsiQiPohKSzQ852S7id57Kod1&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=yd3J99uDl1kfLxVqcClMXw&_nc_tpa=Q5bMBQI3sj2q_J_v6wzuqMR4hrgVFvQC9pLP5K8XU97yTbYGd38bjgvjG-sieks2gByMqltpGNos0LZQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQbeqYmdMHxjj1QrnyYroyiMNjgEGNGxDmFSJtYtAjCovw&oe=6B3D9AC4",
+        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/976919157_122134389855247845_2537991143747923783_n.png?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=9XHOYHK2xh0Q7kNvwHYMJpr&_nc_oc=AdpjRpjRzK9BLy4opnn7o3LypnTGapmu9TLAc_kJhAHz95L69AuosiKH4ro2KxnUsiQiPohKSzQ852S7id57Kod1&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=QBs8fZLs7V5qcLyiu9RIaw&_nc_tpa=Q5bMBQIUpDy2WDHZCU8U-qyLptn5k9yN8OtwDQNNM9qTINzHCH28LlMgLYj1yHLPKz3VqP8NfPoUfiAL&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQYeDe50uYGGATS7l-ll_MD4kUTlj-7A1qEAAVzFJ5aOmg&oe=6B3E7BC4",
         "title": null,
         "body": null,
         "campaigns": [
@@ -257,21 +262,44 @@
         "adsets": [
           "TEST | BROAD | ES | 202612 - PACK REGALO"
         ],
-        "spend": 25.95,
-        "impressions": 2569,
-        "clicks": 26,
-        "reach": 1739,
+        "spend": 76.67,
+        "impressions": 7531,
+        "clicks": 96,
+        "reach": 4410,
+        "purchases": 3.0,
+        "revenue": 264.6,
+        "ctr": 1.27,
+        "cpc": 0.8,
+        "cpa": 25.56,
+        "roas": 3.45
+      },
+      {
+        "creative_id": "1870922100617111",
+        "ad_name": "IMG_WINTERPACK_CASTIGO_07_DIC26",
+        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/969449733_122134335393247845_4280140160364555401_n.png?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=rtsAkrG9tsIQ7kNvwHVLL4c&_nc_oc=Adq9C3CIndkXROu2mxGEeHsACxAHBaXf2WmS4CdWbEFiYgmIMnimL3Sjqb9A4M0RmHrJDMAh0fwZQBza7uEz0mS3&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=QBs8fZLs7V5qcLyiu9RIaw&_nc_tpa=Q5bMBQIVek3vkgmdN4sxdbCWEJEx765F_U54iJPaL_Hq0FO5O-kmAAJ73GlsD4_1o_SJupMIF0_GEURU&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQY4-LdQVvJFiGmuKpGUjitfxxPT1VLPkF4mUwvD1QwIdA&oe=6B3E677F",
+        "title": null,
+        "body": null,
+        "campaigns": [
+          "PERF AO COST CAP | PROSP | BROAD | ES | 202612"
+        ],
+        "adsets": [
+          "TEST | BROAD | ES | 202612 - WINTER PACK"
+        ],
+        "spend": 72.49,
+        "impressions": 3919,
+        "clicks": 89,
+        "reach": 3477,
         "purchases": 0.0,
         "revenue": 0.0,
-        "ctr": 1.01,
-        "cpc": 1.0,
+        "ctr": 2.27,
+        "cpc": 0.81,
         "cpa": 0.0,
         "roas": 0.0
       },
       {
         "creative_id": "1877571083250728",
         "ad_name": "IMG_LOFI_OFERTA_CHOCOLATE_03_DIC26",
-        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/972590743_122134335777247845_423633186593881718_n.png?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=uT_g2AokHxcQ7kNvwElaVIy&_nc_oc=AdoJ7HGpjk6y-rYc9ZQ55FS9OBvIChl5A8hRjv6GScBaAw4XR-YSKZXowiz1LyEy9IAWX-NY0sqAglP8SL2acjVf&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=yd3J99uDl1kfLxVqcClMXw&_nc_tpa=Q5bMBQIh1TyivcqR0s38ur31cxgEhAy_AAcOEZTJxr2F9W5-4PFeLRa8U2OYivSKamvHeNpFbilfK8GZ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQZAGer_a5AqAwcqfmg0EcpgAgrk4GWuAHhihsyT31ShYQ&oe=6B3DB8EB",
+        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/972590743_122134335777247845_423633186593881718_n.png?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=uT_g2AokHxcQ7kNvwElaVIy&_nc_oc=AdoJ7HGpjk6y-rYc9ZQ55FS9OBvIChl5A8hRjv6GScBaAw4XR-YSKZXowiz1LyEy9IAWX-NY0sqAglP8SL2acjVf&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=QBs8fZLs7V5qcLyiu9RIaw&_nc_tpa=Q5bMBQLEga3vtZk61RmivOl3LRrMqXxdlh6D1H3Eh33aju4Enekz2Pz4ZfNu8Ez0ZSIDkUJIVX5qxvhb&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQbj0go6oNkf2VRMVfFNrh810ceGToIj6WROvX93lojeDA&oe=6B3E99EB",
         "title": null,
         "body": null,
         "campaigns": [
@@ -280,21 +308,21 @@
         "adsets": [
           "TEST | BROAD | ES | 202612 - PACK REGALO"
         ],
-        "spend": 6.73,
-        "impressions": 353,
-        "clicks": 7,
-        "reach": 288,
+        "spend": 14.95,
+        "impressions": 1101,
+        "clicks": 17,
+        "reach": 840,
         "purchases": 0.0,
         "revenue": 0.0,
-        "ctr": 1.98,
-        "cpc": 0.96,
+        "ctr": 1.54,
+        "cpc": 0.88,
         "cpa": 0.0,
         "roas": 0.0
       },
       {
         "creative_id": "4564030523860984",
         "ad_name": "IMG_WINTERPACK_HIDRATA_08_DIC26",
-        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/975485563_122134335351247845_2769530450445618907_n.png?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=ZdkwPi70_rgQ7kNvwEguPnO&_nc_oc=Adp51Szxw4gXEj6vNfA5dYZU2zlHwD5P2vicf6FtHkqt6WnR7nqsI-GGesnaYfU4P5OgPgCA0ByRguX9gHqyhcjQ&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=yd3J99uDl1kfLxVqcClMXw&_nc_tpa=Q5bMBQKOuLqf4qPYDD10n9btM-yCjlmsEwIgK1zIV3tR1YLbVL4CXlI3UNVsJMeZVnn4N9YmaSmkHjLH&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQYsyuj-eSDmljpwyWRfM35tqib2n3fpDBwdm0NQG4cPvw&oe=6B3D9BEC",
+        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/975485563_122134335351247845_2769530450445618907_n.png?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=ZdkwPi70_rgQ7kNvwEguPnO&_nc_oc=Adp51Szxw4gXEj6vNfA5dYZU2zlHwD5P2vicf6FtHkqt6WnR7nqsI-GGesnaYfU4P5OgPgCA0ByRguX9gHqyhcjQ&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=QBs8fZLs7V5qcLyiu9RIaw&_nc_tpa=Q5bMBQLJxUU-CNwsOgeXgrputoM7IH1NfwcXBqHGeqKLxLUWR_hFemFGI400v3mAUBd7nDP1WmPSD3j-&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQYl9Ax5RfIagoNS35IqRDZZudFcuIyMsZZTDcewMjAlmw&oe=6B3E7CEC",
         "title": null,
         "body": null,
         "campaigns": [
@@ -303,44 +331,21 @@
         "adsets": [
           "TEST | BROAD | ES | 202612 - WINTER PACK"
         ],
-        "spend": 6.45,
-        "impressions": 218,
-        "clicks": 2,
-        "reach": 194,
-        "purchases": 0.0,
-        "revenue": 0.0,
-        "ctr": 0.92,
-        "cpc": 3.23,
-        "cpa": 0.0,
-        "roas": 0.0
-      },
-      {
-        "creative_id": "962574870272001",
-        "ad_name": "IMG_WINTERPACK_AVISADO_04_DIC26",
-        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/972720488_122134335267247845_2747715013206651072_n.png?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=QYMWipBpfSUQ7kNvwH0Sll2&_nc_oc=AdrpDbXQ-MhAXjKZIbNT9x7n08Q0eBdLZtSaA9KmLgpV_9i4MkB2toptLYxQd_zfDmxU0vbbKJ3bxRZP3uaMXSRf&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=yd3J99uDl1kfLxVqcClMXw&_nc_tpa=Q5bMBQKEDcGxqadbp9mgNWLJ8ltj2hBfjJXjpYxJOHo2S5WJE3vZsGhAHeo7Cb_ag2RpVb7S-0FPQqeQ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQbwQP3T5U6P7vG0v8SCNNoPujLyBhKVoiMXcuYfM18YnA&oe=6B3DAC22",
-        "title": null,
-        "body": null,
-        "campaigns": [
-          "PERF AO COST CAP | PROSP | BROAD | ES | 202612"
-        ],
-        "adsets": [
-          "TEST | BROAD | ES | 202612 - WINTER PACK"
-        ],
-        "spend": 4.72,
-        "impressions": 471,
+        "spend": 9.3,
+        "impressions": 378,
         "clicks": 7,
-        "reach": 384,
+        "reach": 313,
         "purchases": 0.0,
         "revenue": 0.0,
-        "ctr": 1.49,
-        "cpc": 0.67,
+        "ctr": 1.85,
+        "cpc": 1.33,
         "cpa": 0.0,
         "roas": 0.0
       },
       {
         "creative_id": "1219650867297351",
         "ad_name": "IMG_NAVIDAD_JAMON_05_DIC26",
-        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/974900951_122134335519247845_2635479060005653187_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=pkFS7QGGDqoQ7kNvwFijlct&_nc_oc=AdrKFv2Vu7I-G11p7VHKT_uKz38rQPsZPsgk5EI8p6iDytVJ4GohmcY2rQLz_-RiV5LtK-DuAFty4_lgPVAAT0zo&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=yd3J99uDl1kfLxVqcClMXw&_nc_tpa=Q5bMBQIEAo3gsKRFiKu0EARUS6crUkoNr4uTqmGY9KNAwq4QDeKt1sZux6cM9DcDcx_8XAYYDFw9og7K&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQaM88ufzgDKovwOERhuNE4jjpXGknGD-n2Njghgzu_meA&oe=6B3DA647",
+        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/974900951_122134335519247845_2635479060005653187_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=pkFS7QGGDqoQ7kNvwFijlct&_nc_oc=AdrKFv2Vu7I-G11p7VHKT_uKz38rQPsZPsgk5EI8p6iDytVJ4GohmcY2rQLz_-RiV5LtK-DuAFty4_lgPVAAT0zo&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=QBs8fZLs7V5qcLyiu9RIaw&_nc_tpa=Q5bMBQIi-9chsdmhpbrMiL4rlILA9VUBY2LQciSr3NfabvgqIGlaTiybxV6WF21Oda1T0Vpzrn_Tr6hH&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQbEu4y-dvdV1DpAWegGhYMgFRXOHztU6C7Do6BmrQ1yfg&oe=6B3E8747",
         "title": null,
         "body": null,
         "campaigns": [
@@ -349,44 +354,21 @@
         "adsets": [
           "TEST | BROAD | ES | 202612 - OTROS"
         ],
-        "spend": 4.17,
-        "impressions": 527,
-        "clicks": 14,
-        "reach": 312,
+        "spend": 8.89,
+        "impressions": 1612,
+        "clicks": 46,
+        "reach": 822,
         "purchases": 0.0,
         "revenue": 0.0,
-        "ctr": 2.66,
-        "cpc": 0.3,
-        "cpa": 0.0,
-        "roas": 0.0
-      },
-      {
-        "creative_id": "2402321250529501",
-        "ad_name": "IMG_WINTERPACK_CUNADOS_03_DIC26",
-        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/976852779_122134335177247845_7053433018474948771_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=sPGxgS-o74AQ7kNvwHKvVNP&_nc_oc=AdrTbx1E30lmEPdEQXvxB2lzoAt9v4z_-GBiAQ9fVLhBgl3r1Iy61e2cdl9gdnSRwYXiut3t0hwHPP7mFbG5BAaN&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=yd3J99uDl1kfLxVqcClMXw&_nc_tpa=Q5bMBQJ36BNU7GF_SdIku2w4md58knTgW6eivdJEp-nN-jvKYrBfPdXHKg6veaUV5imBo6tswA95XYhS&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQavJsK7eWKOoUugXnYkGfO4hwaV2GwPs3gl9cjipcdcNg&oe=6B3DA389",
-        "title": null,
-        "body": null,
-        "campaigns": [
-          "PERF AO COST CAP | PROSP | BROAD | ES | 202612"
-        ],
-        "adsets": [
-          "TEST | BROAD | ES | 202612 - WINTER PACK"
-        ],
-        "spend": 3.51,
-        "impressions": 263,
-        "clicks": 1,
-        "reach": 222,
-        "purchases": 0.0,
-        "revenue": 0.0,
-        "ctr": 0.38,
-        "cpc": 3.51,
+        "ctr": 2.85,
+        "cpc": 0.19,
         "cpa": 0.0,
         "roas": 0.0
       },
       {
         "creative_id": "1934727084630766",
         "ad_name": "IMG_NAVIDAD_NOVIO_06_DIC26",
-        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/980227525_122134335561247845_3720081503551327986_n.png?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=FROgQ6iX-N0Q7kNvwGnoQgH&_nc_oc=Ado4CzZ0X9BwxuxGqTgB6H7S_7psx2NBczZZmnjxzxsK0tlskQCpEvhaXUSZd1av1xhDRJrwWEoWcWkkEuNMjXGN&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=yd3J99uDl1kfLxVqcClMXw&_nc_tpa=Q5bMBQI0r6CSxSuS3Tmblo8Z0nuQyiFRVNDDqouxDu1jLeAunN4o7IjQq8yocz_XSAL-39ytjtjtBIxZ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQY-qXMWlPKMyrJ7CJEaCc9Kq5qc4sEX1h-oeiLzz-8Mfw&oe=6B3D8DFA",
+        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/980227525_122134335561247845_3720081503551327986_n.png?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=FROgQ6iX-N0Q7kNvwGnoQgH&_nc_oc=Ado4CzZ0X9BwxuxGqTgB6H7S_7psx2NBczZZmnjxzxsK0tlskQCpEvhaXUSZd1av1xhDRJrwWEoWcWkkEuNMjXGN&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=QBs8fZLs7V5qcLyiu9RIaw&_nc_tpa=Q5bMBQLnGY0fS9_kCn2TQ9miGtZ2FTtSu_zd0OLzvcUil7g8x1xtR_KQE3-GdQGtiJno5BOT_bAeZT5G&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQYg7oWUAVPrj4WxAoDRwA_ug9qTSkjHbgBgCu00vK8OIw&oe=6B3E6EFA",
         "title": null,
         "body": null,
         "campaigns": [
@@ -395,44 +377,21 @@
         "adsets": [
           "TEST | BROAD | ES | 202612 - OTROS"
         ],
-        "spend": 3.4,
-        "impressions": 443,
-        "clicks": 3,
-        "reach": 328,
+        "spend": 7.87,
+        "impressions": 949,
+        "clicks": 9,
+        "reach": 625,
         "purchases": 0.0,
         "revenue": 0.0,
-        "ctr": 0.68,
-        "cpc": 1.13,
-        "cpa": 0.0,
-        "roas": 0.0
-      },
-      {
-        "creative_id": "1879936636689838",
-        "ad_name": "IMG_NAVIDAD_EX_10_DIC26",
-        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/958113744_122134335705247845_8760350759030806200_n.png?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=kTUgi7DVqy0Q7kNvwEL_Rcy&_nc_oc=AdpKv9YbIh3yjVz-D9wBHqGohWWPDECLhEAKsHMmWpdSk1j6NKrOrldhbeobMR3Fujp1U68HfPaDPgBLEf8RrhZ7&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=yd3J99uDl1kfLxVqcClMXw&_nc_tpa=Q5bMBQK7wcVr26FkIHzbYlA7V2m5Y621UCSsidicVHyJ12F-sWaSkZDpk2BULE1vb8VhZh-OeFYF2EEP&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQacArqAL0Us6q76VNMZY2cimV4ahcwmla9U3MV-5bwgRg&oe=6B3DA1F1",
-        "title": null,
-        "body": null,
-        "campaigns": [
-          "PERF AO COST CAP | PROSP | BROAD | ES | 202612"
-        ],
-        "adsets": [
-          "TEST | BROAD | ES | 202612 - OTROS"
-        ],
-        "spend": 2.34,
-        "impressions": 173,
-        "clicks": 3,
-        "reach": 150,
-        "purchases": 0.0,
-        "revenue": 0.0,
-        "ctr": 1.73,
-        "cpc": 0.78,
+        "ctr": 0.95,
+        "cpc": 0.87,
         "cpa": 0.0,
         "roas": 0.0
       },
       {
         "creative_id": "2298884527354904",
         "ad_name": "IMG_NAVIDAD_27GRADOS_03_DIC26",
-        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/971499016_122134335447247845_4690797905174869433_n.png?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=39x5s4P5yFYQ7kNvwH0pjMq&_nc_oc=AdqdyyY-xbyTINxkTsD0CoW8HMFlYTaK-rOVHzBe6DRgBCWI6p9aT4pABPAVSCG_U5ErZgpNI_srquk8kbPL5n8X&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=yd3J99uDl1kfLxVqcClMXw&_nc_tpa=Q5bMBQLYjERr87MhvmRofE2IzzemAzUz6yoCaapuGTnp3P8tupVFDo2z4SkE1rxMScHKh-OR5bFXI8EO&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQYerFq3asuw2qtZMiRaN7Uo3X0CFP179JhdlaJ6TDtxVw&oe=6B3DA1B1",
+        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/971499016_122134335447247845_4690797905174869433_n.png?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=39x5s4P5yFYQ7kNvwH0pjMq&_nc_oc=AdqdyyY-xbyTINxkTsD0CoW8HMFlYTaK-rOVHzBe6DRgBCWI6p9aT4pABPAVSCG_U5ErZgpNI_srquk8kbPL5n8X&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=QBs8fZLs7V5qcLyiu9RIaw&_nc_tpa=Q5bMBQJha8ckL9QTN2cLNVt6Eg6ZGoAKYYX6pDi6cLgxfzeqpIIIMkFIvBCW0FLE12wSQ2EjJFpPGVyc&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQb9W8cUPkLzS39Mf8vO1KDNP5zCxcmKdwHn6-G_1jpZtA&oe=6B3E82B1",
         "title": null,
         "body": null,
         "campaigns": [
@@ -441,21 +400,90 @@
         "adsets": [
           "TEST | BROAD | ES | 202612 - OTROS"
         ],
-        "spend": 2.02,
-        "impressions": 135,
-        "clicks": 2,
-        "reach": 124,
+        "spend": 6.49,
+        "impressions": 657,
+        "clicks": 34,
+        "reach": 506,
         "purchases": 0.0,
         "revenue": 0.0,
-        "ctr": 1.48,
-        "cpc": 1.01,
+        "ctr": 5.18,
+        "cpc": 0.19,
+        "cpa": 0.0,
+        "roas": 0.0
+      },
+      {
+        "creative_id": "962574870272001",
+        "ad_name": "IMG_WINTERPACK_AVISADO_04_DIC26",
+        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/972720488_122134335267247845_2747715013206651072_n.png?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=QYMWipBpfSUQ7kNvwH0Sll2&_nc_oc=AdrpDbXQ-MhAXjKZIbNT9x7n08Q0eBdLZtSaA9KmLgpV_9i4MkB2toptLYxQd_zfDmxU0vbbKJ3bxRZP3uaMXSRf&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=QBs8fZLs7V5qcLyiu9RIaw&_nc_tpa=Q5bMBQJAvOMys33wPTALD3iBsy830uhXJKghdoFB5Rx80wQ1PJzV1y9MO2o1_MDZBjWEuTpHHpA5k7WT&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQY6WXBgUaeQkSQsC_FzF9LhAfru6HTgsEdBZRp4GCH0mg&oe=6B3E8D22",
+        "title": null,
+        "body": null,
+        "campaigns": [
+          "PERF AO COST CAP | PROSP | BROAD | ES | 202612"
+        ],
+        "adsets": [
+          "TEST | BROAD | ES | 202612 - WINTER PACK"
+        ],
+        "spend": 6.47,
+        "impressions": 705,
+        "clicks": 14,
+        "reach": 539,
+        "purchases": 0.0,
+        "revenue": 0.0,
+        "ctr": 1.99,
+        "cpc": 0.46,
+        "cpa": 0.0,
+        "roas": 0.0
+      },
+      {
+        "creative_id": "2402321250529501",
+        "ad_name": "IMG_WINTERPACK_CUNADOS_03_DIC26",
+        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/976852779_122134335177247845_7053433018474948771_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=wmJeWXzsaiYQ7kNvwHwKLLm&_nc_oc=AdovQmDDmXSUQrJlxoqprMuGPKZF3YWmgvZWGTEJbrsobrY8kelQpg0mW14zLOe-ugA_V3zaeZb_apfCFkpnAtNQ&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=QBs8fZLs7V5qcLyiu9RIaw&_nc_tpa=Q5bMBQLRBSSWzoHf3AB2ev_Ehqgk_FJNL1lUrbwxTLxP13T4pA_AgNPUaeYGa6IwJR2yTJx6A0oGcn-k&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQaEZcQ48gmL3G9WFpqqBIfP9-o3yecJrhIkZY71jYBZhg&oe=6B3E8489",
+        "title": null,
+        "body": null,
+        "campaigns": [
+          "PERF AO COST CAP | PROSP | BROAD | ES | 202612"
+        ],
+        "adsets": [
+          "TEST | BROAD | ES | 202612 - WINTER PACK"
+        ],
+        "spend": 4.45,
+        "impressions": 331,
+        "clicks": 3,
+        "reach": 273,
+        "purchases": 0.0,
+        "revenue": 0.0,
+        "ctr": 0.91,
+        "cpc": 1.48,
+        "cpa": 0.0,
+        "roas": 0.0
+      },
+      {
+        "creative_id": "1879936636689838",
+        "ad_name": "IMG_NAVIDAD_EX_10_DIC26",
+        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/958113744_122134335705247845_8760350759030806200_n.png?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=Bm6zBoQsZbUQ7kNvwGNX4LL&_nc_oc=Adq5TuHcXINXDFxBQUimG3YFYCcgVKda54jsNwlOBsOqAsPXbcib2YI_jhqd-F8-7IJjvG0eHY700s1T7D8UCjAN&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=QBs8fZLs7V5qcLyiu9RIaw&_nc_tpa=Q5bMBQJCJp5mrV43Ff1e6GvCr6qPpYPcfFaETDa3nqQLBAUQMu0kYtfcKAe_H0QcC6PHa6Bkm_8NZ-NZ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQZJC0Ij0mfzs34WAfeLHNp5N50wxxvcY8pv06bLPhJ_Xw&oe=6B3E82F1",
+        "title": null,
+        "body": null,
+        "campaigns": [
+          "PERF AO COST CAP | PROSP | BROAD | ES | 202612"
+        ],
+        "adsets": [
+          "TEST | BROAD | ES | 202612 - OTROS"
+        ],
+        "spend": 3.77,
+        "impressions": 342,
+        "clicks": 5,
+        "reach": 273,
+        "purchases": 0.0,
+        "revenue": 0.0,
+        "ctr": 1.46,
+        "cpc": 0.75,
         "cpa": 0.0,
         "roas": 0.0
       },
       {
         "creative_id": "2464648877677406",
         "ad_name": "IMG_WINTERPACK_PROPOSITOS_06_DIC26",
-        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/975123115_122134335303247845_7593043226201117547_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=IsNxQhFaW54Q7kNvwFKiKxy&_nc_oc=AdoafABxHh3hlm-BVEca3cTz3I-VDUFBEsjlHY8WZYr7ntd4U3fTc6ho1r3jcvI8auQoLQegr7EkkzpR8tSwKW5s&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=yd3J99uDl1kfLxVqcClMXw&_nc_tpa=Q5bMBQK6Q344FyCqQcLga5mEWN8LlZ4YncBKV2HhK6c_11TnQv-ZX7qsj4sVe7akFkVQsB-wbvNgqHpJ&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQbLtFZON89trrZVmvB-sFR2cOoYpa4KQu_YkCZfN5yHRw&oe=6B3D96CF",
+        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/975123115_122134335303247845_7593043226201117547_n.png?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=IsNxQhFaW54Q7kNvwFKiKxy&_nc_oc=AdoafABxHh3hlm-BVEca3cTz3I-VDUFBEsjlHY8WZYr7ntd4U3fTc6ho1r3jcvI8auQoLQegr7EkkzpR8tSwKW5s&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=QBs8fZLs7V5qcLyiu9RIaw&_nc_tpa=Q5bMBQIVE8PtLKk8hvLXLBvA9q8BR4tzv2_Cuyi4eU4F3eWH8uwxtOAE-K2VaEfOT30Ue0A9SfhxLAj3&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQa3jCrpO_-tsIeFDK4fhShtaWQyR7TqefwMcDRgh7MU4w&oe=6B3E77CF",
         "title": null,
         "body": null,
         "campaigns": [
@@ -464,44 +492,21 @@
         "adsets": [
           "TEST | BROAD | ES | 202612 - WINTER PACK"
         ],
-        "spend": 1.98,
-        "impressions": 58,
+        "spend": 3.05,
+        "impressions": 78,
         "clicks": 2,
-        "reach": 58,
+        "reach": 76,
         "purchases": 0.0,
         "revenue": 0.0,
-        "ctr": 3.45,
-        "cpc": 0.99,
-        "cpa": 0.0,
-        "roas": 0.0
-      },
-      {
-        "creative_id": "1202805665609916",
-        "ad_name": "IMG_WINTERPACK_EX_02_DIC26",
-        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/975165811_122134335141247845_7547743318119077783_n.png?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=_JaiWH2DWYEQ7kNvwFq4T5r&_nc_oc=AdqDIz9AmaAiEq5i5QW55-51IzoQI0BRNvzCOGGAsHkl19YVeuLPPSZwTMzqmIqslhLjv90bf4KL7cFeUsPzYIxj&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=yd3J99uDl1kfLxVqcClMXw&_nc_tpa=Q5bMBQKmdHUE4KXhan6Mxt6KttSjKlrDX1wPN0vGvPwZ7t4bttgEWTU_FcOy6euLnN8p8c9xhY4WSsui&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQY1VxJtCFbqb8kDrB4j7In67Nq3p_7HkS_5oDZ9WM0ZFg&oe=6B3DB31E",
-        "title": null,
-        "body": null,
-        "campaigns": [
-          "PERF AO COST CAP | PROSP | BROAD | ES | 202612"
-        ],
-        "adsets": [
-          "TEST | BROAD | ES | 202612 - WINTER PACK"
-        ],
-        "spend": 1.53,
-        "impressions": 100,
-        "clicks": 1,
-        "reach": 87,
-        "purchases": 0.0,
-        "revenue": 0.0,
-        "ctr": 1.0,
-        "cpc": 1.53,
+        "ctr": 2.56,
+        "cpc": 1.52,
         "cpa": 0.0,
         "roas": 0.0
       },
       {
         "creative_id": "2612118565934621",
         "ad_name": "VID_HOTCHOCOLATE_NAVIDAD_26S_DIC26",
-        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t15.5256-10/980736371_1213026637814758_1839734541097184381_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=Fg56TKeek9UQ7kNvwEH53cv&_nc_oc=AdqJLeNs2XjdVUWAQwelNxCMfKpfe4KkMLQpCLa1wxSgn_pOF8-jz5GelFFXr8vvc5uum9ZwwnBJKBn2Jz-mSY_C&_nc_zt=23&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=yd3J99uDl1kfLxVqcClMXw&_nc_tpa=Q5bMBQL7-NNJcjzYhO6dUSMqzyqC0YvqOEn44sLGgoFh45L2mDSx7Ha0-1pg4Msj4mB7slAGTTawgJXR&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=d2b52d&_nc_sid=58080a&oh=00_AQZtNEEFUX7BabuMzpXQpAK9l7bq_P-i8BS2fP_Ceg9K3Q&oe=6B3DABD7",
+        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t15.5256-10/980736371_1213026637814758_1839734541097184381_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=Fg56TKeek9UQ7kNvwEH53cv&_nc_oc=AdqJLeNs2XjdVUWAQwelNxCMfKpfe4KkMLQpCLa1wxSgn_pOF8-jz5GelFFXr8vvc5uum9ZwwnBJKBn2Jz-mSY_C&_nc_zt=23&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=QBs8fZLs7V5qcLyiu9RIaw&_nc_tpa=Q5bMBQL9NPfhcMmOv7xl_lncnmCoM9NY-EUL_gHbc7xwJ6gbX2THCXiNXFkyz7D30_phJInzlvOzlk0M&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=d2b52d&_nc_sid=58080a&oh=00_AQbA3YC1g6Dh4zmbYN0_F-pbMazBBe7-_W0InHMDSa8RyQ&oe=6B3E8CD7",
         "title": "Electrolitos para tomar en calcetines",
         "body": "Fuera tacones. Fuera corona. Calcetines y chocolate caliente.\n\nLIT Chocolate son electrolitos sabor chocolate, para tomar en agua o leche caliente y solo este invierno. 500 mg de sodio, 150 mg de potasio y 60 mg de magnesio. Cero azúcar.\n\nWinter Pack: una caja de LIT Chocolate (30 sobres) con calcetines LIT de regalo.",
         "campaigns": [
@@ -510,21 +515,44 @@
         "adsets": [
           "TEST | BROAD | ES | 202612 - WINTER PACK"
         ],
-        "spend": 1.4,
-        "impressions": 75,
-        "clicks": 0,
-        "reach": 59,
+        "spend": 2.49,
+        "impressions": 90,
+        "clicks": 1,
+        "reach": 72,
         "purchases": 0.0,
         "revenue": 0.0,
-        "ctr": 0.0,
-        "cpc": 0.0,
+        "ctr": 1.11,
+        "cpc": 2.49,
+        "cpa": 0.0,
+        "roas": 0.0
+      },
+      {
+        "creative_id": "1202805665609916",
+        "ad_name": "IMG_WINTERPACK_EX_02_DIC26",
+        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/975165811_122134335141247845_7547743318119077783_n.png?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=_JaiWH2DWYEQ7kNvwFq4T5r&_nc_oc=AdqDIz9AmaAiEq5i5QW55-51IzoQI0BRNvzCOGGAsHkl19YVeuLPPSZwTMzqmIqslhLjv90bf4KL7cFeUsPzYIxj&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=QBs8fZLs7V5qcLyiu9RIaw&_nc_tpa=Q5bMBQLNMVZWif1Sjy5WiAvLT9Y-PV6c2DVHOBZuGGCm7pmWcq_cGF-1Wyy4GgISVMcuWIKyurzwI5p9&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQbdbpgcETbH-F7FeTl1hY6u_J6eDC2amHIHVwsmpHF4tw&oe=6B3E941E",
+        "title": null,
+        "body": null,
+        "campaigns": [
+          "PERF AO COST CAP | PROSP | BROAD | ES | 202612"
+        ],
+        "adsets": [
+          "TEST | BROAD | ES | 202612 - WINTER PACK"
+        ],
+        "spend": 2.15,
+        "impressions": 149,
+        "clicks": 2,
+        "reach": 115,
+        "purchases": 0.0,
+        "revenue": 0.0,
+        "ctr": 1.34,
+        "cpc": 1.07,
         "cpa": 0.0,
         "roas": 0.0
       },
       {
         "creative_id": "1497678562472169",
         "ad_name": "IMG_NAVIDAD_CUNADO_11_DIC26",
-        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/973978770_122134335741247845_5031686624403784452_n.png?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=KzdH0HHoyk4Q7kNvwGJQd67&_nc_oc=AdpUFn9Ri9t9qs3e4jhH1JaYvR8GybV2ohJvZO_YDWVZvFq1rg01VRhtAhXXZkPRBxy5xY8XFOVZRZ4FdwFno5hi&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=yd3J99uDl1kfLxVqcClMXw&_nc_tpa=Q5bMBQJquzn6xKNlZmoHyFU_9bRn-IuuSlTi0Z5hq96l-jwFCEbSFDv3sT1yGsiTTHZb2wurSB1_H-mo&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQYjhmuI-bc13H8gNxq_zekJIQq2Os0-BvrKPc3b0Mv1LA&oe=6B3DB349",
+        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/973978770_122134335741247845_5031686624403784452_n.png?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=KzdH0HHoyk4Q7kNvwGJQd67&_nc_oc=AdpUFn9Ri9t9qs3e4jhH1JaYvR8GybV2ohJvZO_YDWVZvFq1rg01VRhtAhXXZkPRBxy5xY8XFOVZRZ4FdwFno5hi&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=QBs8fZLs7V5qcLyiu9RIaw&_nc_tpa=Q5bMBQKK8XP9YqoEkAi98OrcJ7W_9ukF0yYfEmq8Ncft_PijMbJuFmVOSu3Qh21YuvrVJBbnzBE0Ef9O&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQb9GaWaA9vcaAQ7ROxRkamJnqcvP9hzoMIvWisaTZhNdg&oe=6B3E9449",
         "title": null,
         "body": null,
         "campaigns": [
@@ -533,10 +561,10 @@
         "adsets": [
           "TEST | BROAD | ES | 202612 - OTROS"
         ],
-        "spend": 1.33,
-        "impressions": 79,
+        "spend": 1.85,
+        "impressions": 111,
         "clicks": 0,
-        "reach": 73,
+        "reach": 100,
         "purchases": 0.0,
         "revenue": 0.0,
         "ctr": 0.0,
@@ -547,7 +575,7 @@
       {
         "creative_id": "1486010787070669",
         "ad_name": "IMG_WINTERPACK_ABUELA_01_DIC26",
-        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/958113710_122134335123247845_3934485955088623950_n.png?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=EWFHswMu1uUQ7kNvwGXPb8-&_nc_oc=AdonhgyTxx_wOBhy_P2zOpX1kxFCum1zb9LZVy2cKTMWpqyKqJnZdwAPuRtc3W3fcCYvYLCiO68QG4aRhnf1XQbc&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=yd3J99uDl1kfLxVqcClMXw&_nc_tpa=Q5bMBQIXBozzQekJk-xaz4SrpBt_AYWGpvZ0UZTXjYV1yzvmHqn8Ve_3UjOenuelW4C01nw6vy7elqGf&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQYbooJQ6Pse9MtwSXI4eQEEVmgSoK2dxuqqG13Lciv2Bg&oe=6B3DAD1A",
+        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/958113710_122134335123247845_3934485955088623950_n.png?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=EWFHswMu1uUQ7kNvwGXPb8-&_nc_oc=AdonhgyTxx_wOBhy_P2zOpX1kxFCum1zb9LZVy2cKTMWpqyKqJnZdwAPuRtc3W3fcCYvYLCiO68QG4aRhnf1XQbc&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=QBs8fZLs7V5qcLyiu9RIaw&_nc_tpa=Q5bMBQKxoBTWkRlsa8MlZxYKIT0W-sNzdGimH8t0a37nKwyiQPJAM7oWLW2_Hao5wnGOKk2PlbcCHT7Z&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQZepuzHCinvL1PAuQyFhUpBA2cJyQRd7m8ynLdkHSeA3Q&oe=6B3E8E1A",
         "title": null,
         "body": null,
         "campaigns": [
@@ -556,21 +584,44 @@
         "adsets": [
           "TEST | BROAD | ES | 202612 - WINTER PACK"
         ],
-        "spend": 0.77,
-        "impressions": 84,
+        "spend": 0.87,
+        "impressions": 97,
         "clicks": 1,
-        "reach": 78,
+        "reach": 89,
         "purchases": 0.0,
         "revenue": 0.0,
-        "ctr": 1.19,
-        "cpc": 0.77,
+        "ctr": 1.03,
+        "cpc": 0.87,
+        "cpa": 0.0,
+        "roas": 0.0
+      },
+      {
+        "creative_id": "2724723027990885",
+        "ad_name": "VID_HOTCHOCOLATE_NAVIDAD_15S_DIC26",
+        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t15.5256-10/980794810_1466774662106959_8312127399259125436_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=gq3PIMnf2I4Q7kNvwEiBtEt&_nc_oc=AdroIb_umIPZQ2-IyxurC2snR0MX_Kiw42SbSNlh7sbrapBQuRKF6QVcx8lu9quxC6i8WoRsVhWFXf1xXJVfin3L&_nc_zt=23&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=QBs8fZLs7V5qcLyiu9RIaw&_nc_tpa=Q5bMBQKbnXUVd820H6NDgPmSMS-b7qqoFXsB_w8DXpbK40a5a-BKQuOiWLOPvhiIH_6dW-S-Vqzb9yj_&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=d2b52d&_nc_sid=58080a&oh=00_AQYJlewhX3Jwo4duSWZ7L38TdUBK_oIEk_VA085OmqfCvw&oe=6B3E7560",
+        "title": "Electrolitos para aguantar las fiestas",
+        "body": "Las fiestas cansan. Que se lo digan al árbol.\n\nLIT Chocolate son electrolitos para tomar en agua o leche caliente: 500 mg de sodio, 150 mg de potasio y 60 mg de magnesio, que ayuda a disminuir el cansancio y la fatiga. Cero azúcar y solo este invierno.\n\nWinter Pack: una caja de LIT Chocolate (30 sobres) con calcetines LIT de regalo.",
+        "campaigns": [
+          "PERF AO COST CAP | PROSP | BROAD | ES | 202612"
+        ],
+        "adsets": [
+          "TEST | BROAD | ES | 202612 - WINTER PACK"
+        ],
+        "spend": 0.67,
+        "impressions": 44,
+        "clicks": 0,
+        "reach": 36,
+        "purchases": 0.0,
+        "revenue": 0.0,
+        "ctr": 0.0,
+        "cpc": 0.0,
         "cpa": 0.0,
         "roas": 0.0
       },
       {
         "creative_id": "1190276366842403",
         "ad_name": "IMG_NAVIDAD_VENIR_07_DIC26",
-        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/970770527_122134335597247845_3645182314244498980_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=GHMqMMIqYdUQ7kNvwEqweq7&_nc_oc=AdoWiFpZp3PUwfz5oIPonRm7AoIqRvBmfjW5wsyp5AagJQBQV2AIQim_HiJrgBe57T7LrhEGkI3NvztkhOdtRiBn&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=yd3J99uDl1kfLxVqcClMXw&_nc_tpa=Q5bMBQIcWrvP7sFPSbyWsjlnJL8YJ1ZyP-pRu1vHbEfkQklloAg8rWnSU2_PE1W5nEo7lXWFdFCyr2ox&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQZQIKWgbVb7KRG4d3-gpmjy7UGMXK_u-cKCNvLP6FUnRQ&oe=6B3D8F81",
+        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/970770527_122134335597247845_3645182314244498980_n.png?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=GHMqMMIqYdUQ7kNvwEqweq7&_nc_oc=AdoWiFpZp3PUwfz5oIPonRm7AoIqRvBmfjW5wsyp5AagJQBQV2AIQim_HiJrgBe57T7LrhEGkI3NvztkhOdtRiBn&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=QBs8fZLs7V5qcLyiu9RIaw&_nc_tpa=Q5bMBQJFeAMAl1l2EYWoYIwDOkFh7izS6tqPAEfLPQb7FxutbP-E-4eQKsmXnNxA59IIwxGNRbVyMuxA&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQYsQMuXRYQz2UA6SwImQ7t9XG9Z3LCynIHagO3rN_xGNg&oe=6B3E7081",
         "title": null,
         "body": null,
         "campaigns": [
@@ -591,32 +642,9 @@
         "roas": 0.0
       },
       {
-        "creative_id": "2724723027990885",
-        "ad_name": "VID_HOTCHOCOLATE_NAVIDAD_15S_DIC26",
-        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t15.5256-10/980794810_1466774662106959_8312127399259125436_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=gq3PIMnf2I4Q7kNvwEiBtEt&_nc_oc=AdroIb_umIPZQ2-IyxurC2snR0MX_Kiw42SbSNlh7sbrapBQuRKF6QVcx8lu9quxC6i8WoRsVhWFXf1xXJVfin3L&_nc_zt=23&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=yd3J99uDl1kfLxVqcClMXw&_nc_tpa=Q5bMBQIqZjAdrX2XafkFIPgULKuJs0ud8GrMoL650qBhIiEutvutXlUe8RRhsQLkCrSASgZnXkIYg5iY&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=d2b52d&_nc_sid=58080a&oh=00_AQb_Gk3fcAsP-YmgZiJwFlzjMXi0Ml_fKz24o8sYtafP7w&oe=6B3D9460",
-        "title": "Electrolitos para aguantar las fiestas",
-        "body": "Las fiestas cansan. Que se lo digan al árbol.\n\nLIT Chocolate son electrolitos para tomar en agua o leche caliente: 500 mg de sodio, 150 mg de potasio y 60 mg de magnesio, que ayuda a disminuir el cansancio y la fatiga. Cero azúcar y solo este invierno.\n\nWinter Pack: una caja de LIT Chocolate (30 sobres) con calcetines LIT de regalo.",
-        "campaigns": [
-          "PERF AO COST CAP | PROSP | BROAD | ES | 202612"
-        ],
-        "adsets": [
-          "TEST | BROAD | ES | 202612 - WINTER PACK"
-        ],
-        "spend": 0.48,
-        "impressions": 30,
-        "clicks": 0,
-        "reach": 27,
-        "purchases": 0.0,
-        "revenue": 0.0,
-        "ctr": 0.0,
-        "cpc": 0.0,
-        "cpa": 0.0,
-        "roas": 0.0
-      },
-      {
         "creative_id": "1835431951068300",
         "ad_name": "IMG_NAVIDAD_HOHOHO_04_DIC26",
-        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/974811717_122134335501247845_3588894001846643433_n.png?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=yiqbk1HAiR8Q7kNvwEZQrVp&_nc_oc=AdpDboHxMEGfSnsUiMVXmOPJ-PrkVx6ObC0V_lHL1rXL7uq8x7tkimGny6Z5Qh5BvmSV_uczGZRvPfB3aWztsQ5h&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=yd3J99uDl1kfLxVqcClMXw&_nc_tpa=Q5bMBQI5B-iJpSHlCpLmrSc3PlUsIXwij3-hbgPXq7O0vvkv3a-PB22DpwPjXIF3BAsP90xtK4fq2J94&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQZrXyKXmDRXxjfrpYrE82hTJLoywoUC6mVVj6Jh6RiQ8Q&oe=6B3D9127",
+        "thumbnail_url": "https://scontent-hel3-1.xx.fbcdn.net/v/t45.1600-4/974811717_122134335501247845_3588894001846643433_n.png?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_ohc=yiqbk1HAiR8Q7kNvwEZQrVp&_nc_oc=AdpDboHxMEGfSnsUiMVXmOPJ-PrkVx6ObC0V_lHL1rXL7uq8x7tkimGny6Z5Qh5BvmSV_uczGZRvPfB3aWztsQ5h&_nc_zt=1&_nc_ht=scontent-hel3-1.xx&edm=AAwGEdEEAAAA&_nc_gid=QBs8fZLs7V5qcLyiu9RIaw&_nc_tpa=Q5bMBQJUv65ZfR7L7Gm0B6opshTHuOax10QEAi3sXH3YXHNKHzxKW3iySpT4roS4EX5qm3GwOJH0G9p-&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQb9ix9ggVshnBoBkOS79nVt7mhuWLi4h-4mkN3jHf3bnw&oe=6B3E7227",
         "title": null,
         "body": null,
         "campaigns": [
@@ -625,10 +653,10 @@
         "adsets": [
           "TEST | BROAD | ES | 202612 - OTROS"
         ],
-        "spend": 0.25,
-        "impressions": 27,
+        "spend": 0.26,
+        "impressions": 28,
         "clicks": 0,
-        "reach": 25,
+        "reach": 26,
         "purchases": 0.0,
         "revenue": 0.0,
         "ctr": 0.0,
@@ -651,13 +679,13 @@
       "revenue_total": 0.0,
       "revenue_campaigns": 0.0,
       "revenue_flows": 0.0,
-      "sends": 97,
-      "opens": 27,
-      "clicks": 3,
-      "unsubs": 1,
-      "open_rate": 27.84,
-      "click_rate": 3.09,
-      "unsub_rate": 1.03
+      "sends": 168,
+      "opens": 59,
+      "clicks": 4,
+      "unsubs": 2,
+      "open_rate": 35.12,
+      "click_rate": 2.38,
+      "unsub_rate": 1.19
     },
     "daily": [
       {
@@ -666,34 +694,67 @@
         "sends": 0,
         "opens": 0,
         "open_rate": 0.0
+      },
+      {
+        "date": "2027-01-02",
+        "revenue": 0.0,
+        "sends": 0,
+        "opens": 0,
+        "open_rate": 0.0
       }
     ],
     "flows": [
       {
-        "flow_id": "RE2Zq2",
-        "name": "[SUSCRIPCIÓN] Email + WhatsApp: Renovación 48h (Botella)",
-        "status": "live",
-        "sends": 14,
-        "opens": 5,
-        "clicks": 1,
-        "unsubs": 0,
-        "revenue": 0.0,
-        "open_rate": 35.71,
-        "click_rate": 7.14,
-        "unsub_rate": 0.0
-      },
-      {
         "flow_id": "WPWgym",
         "name": "[CAPTACIÓN] Email: Bienvenida · Primera compra",
         "status": "live",
-        "sends": 29,
-        "opens": 8,
+        "sends": 56,
+        "opens": 22,
         "clicks": 1,
-        "unsubs": 1,
+        "unsubs": 2,
         "revenue": 0.0,
-        "open_rate": 27.59,
+        "open_rate": 39.29,
+        "click_rate": 1.79,
+        "unsub_rate": 3.57
+      },
+      {
+        "flow_id": "TL8hbE",
+        "name": "[SUSCRIPCIÓN] Email: Cambio de plan",
+        "status": "live",
+        "sends": 2,
+        "opens": 1,
+        "clicks": 0,
+        "unsubs": 0,
+        "revenue": 0.0,
+        "open_rate": 50.0,
+        "click_rate": 0.0,
+        "unsub_rate": 0.0
+      },
+      {
+        "flow_id": "S3v9WL",
+        "name": "[CAPTACIÓN] Email + WhatsApp: Producto visto",
+        "status": "live",
+        "sends": 2,
+        "opens": 0,
+        "clicks": 0,
+        "unsubs": 0,
+        "revenue": 0.0,
+        "open_rate": 0.0,
+        "click_rate": 0.0,
+        "unsub_rate": 0.0
+      },
+      {
+        "flow_id": "RE2Zq2",
+        "name": "[SUSCRIPCIÓN] Email + WhatsApp: Renovación 48h (Botella)",
+        "status": "live",
+        "sends": 29,
+        "opens": 7,
+        "clicks": 1,
+        "unsubs": 0,
+        "revenue": 0.0,
+        "open_rate": 24.14,
         "click_rate": 3.45,
-        "unsub_rate": 3.45
+        "unsub_rate": 0.0
       },
       {
         "flow_id": "UAH3ug",
@@ -709,54 +770,15 @@
         "unsub_rate": 0.0
       },
       {
-        "flow_id": "YwY98Q",
-        "name": "[ONE SHOT] Email + WhatsApp: Conversión a envío recurrente",
-        "status": "live",
-        "sends": 16,
-        "opens": 3,
-        "clicks": 0,
-        "unsubs": 0,
-        "revenue": 0.0,
-        "open_rate": 18.75,
-        "click_rate": 0.0,
-        "unsub_rate": 0.0
-      },
-      {
-        "flow_id": "RVFpwE",
-        "name": "[SUSCRIPCIÓN] Email: Upselling pack 3+1",
-        "status": "live",
-        "sends": 5,
-        "opens": 1,
-        "clicks": 0,
-        "unsubs": 0,
-        "revenue": 0.0,
-        "open_rate": 20.0,
-        "click_rate": 0.0,
-        "unsub_rate": 0.0
-      },
-      {
-        "flow_id": "V6HTh7",
-        "name": "[CAPTACIÓN] Email + WhatsApp: Checkout abandonado",
-        "status": "live",
-        "sends": 12,
-        "opens": 2,
-        "clicks": 0,
-        "unsubs": 0,
-        "revenue": 0.0,
-        "open_rate": 16.67,
-        "click_rate": 0.0,
-        "unsub_rate": 0.0
-      },
-      {
         "flow_id": "VYhGtt",
         "name": "[SUSCRIPCIÓN] Email + WhatsApp: Cancelación y recuperación",
         "status": "live",
-        "sends": 11,
-        "opens": 6,
+        "sends": 16,
+        "opens": 7,
         "clicks": 0,
         "unsubs": 0,
         "revenue": 0.0,
-        "open_rate": 54.55,
+        "open_rate": 43.75,
         "click_rate": 0.0,
         "unsub_rate": 0.0
       },
@@ -764,38 +786,51 @@
         "flow_id": "UQTRJ8",
         "name": "[SUSCRIPCIÓN] Email + WhatsApp: Fallo de pago",
         "status": "live",
-        "sends": 2,
-        "opens": 1,
+        "sends": 3,
+        "opens": 2,
+        "clicks": 1,
+        "unsubs": 0,
+        "revenue": 0.0,
+        "open_rate": 66.67,
+        "click_rate": 33.33,
+        "unsub_rate": 0.0
+      },
+      {
+        "flow_id": "YwY98Q",
+        "name": "[ONE SHOT] Email + WhatsApp: Conversión a envío recurrente",
+        "status": "live",
+        "sends": 26,
+        "opens": 9,
         "clicks": 0,
         "unsubs": 0,
         "revenue": 0.0,
-        "open_rate": 50.0,
+        "open_rate": 34.62,
         "click_rate": 0.0,
         "unsub_rate": 0.0
       },
       {
-        "flow_id": "TL8hbE",
-        "name": "[SUSCRIPCIÓN] Email: Cambio de plan",
+        "flow_id": "RVFpwE",
+        "name": "[SUSCRIPCIÓN] Email: Upselling pack 3+1",
         "status": "live",
-        "sends": 1,
-        "opens": 0,
+        "sends": 8,
+        "opens": 2,
         "clicks": 0,
         "unsubs": 0,
         "revenue": 0.0,
-        "open_rate": 0.0,
+        "open_rate": 25.0,
         "click_rate": 0.0,
         "unsub_rate": 0.0
       },
       {
-        "flow_id": "S3v9WL",
-        "name": "[CAPTACIÓN] Email + WhatsApp: Producto visto",
+        "flow_id": "V6HTh7",
+        "name": "[CAPTACIÓN] Email + WhatsApp: Checkout abandonado",
         "status": "live",
-        "sends": 1,
-        "opens": 0,
+        "sends": 20,
+        "opens": 6,
         "clicks": 0,
         "unsubs": 0,
         "revenue": 0.0,
-        "open_rate": 0.0,
+        "open_rate": 30.0,
         "click_rate": 0.0,
         "unsub_rate": 0.0
       },
@@ -817,11 +852,11 @@
         "name": "[SUSCRIPCIÓN] Email: Aviso de skip",
         "status": "live",
         "sends": 1,
-        "opens": 0,
+        "opens": 1,
         "clicks": 0,
         "unsubs": 0,
         "revenue": 0.0,
-        "open_rate": 0.0,
+        "open_rate": 100.0,
         "click_rate": 0.0,
         "unsub_rate": 0.0
       },
@@ -830,11 +865,11 @@
         "name": "[CAPTACIÓN] Email: Página vista sin ficha",
         "status": "live",
         "sends": 2,
-        "opens": 0,
+        "opens": 1,
         "clicks": 0,
         "unsubs": 0,
         "revenue": 0.0,
-        "open_rate": 0.0,
+        "open_rate": 50.0,
         "click_rate": 0.0,
         "unsub_rate": 0.0
       },
@@ -856,48 +891,73 @@
   },
   "shopify": {
     "totals": {
-      "orders": 13,
-      "revenue": 530.98,
+      "orders": 33,
+      "revenue": 1485.43,
       "refunds": 0.0,
-      "net_revenue": 530.98,
-      "aov": 40.84,
-      "new_customers": 3,
-      "returning_customers": 10,
-      "subscription_orders": 12,
-      "onetime_orders": 1,
-      "subscription_revenue": 493.18,
-      "onetime_revenue": 37.8,
-      "subscription_pct": 92.31,
-      "returning_pct": 76.92,
+      "net_revenue": 1485.43,
+      "aov": 45.01,
+      "new_customers": 14,
+      "returning_customers": 19,
+      "subscription_orders": 22,
+      "onetime_orders": 11,
+      "subscription_revenue": 842.83,
+      "onetime_revenue": 642.6,
+      "subscription_pct": 66.67,
+      "returning_pct": 57.58,
       "refund_rate": 0.0
     },
     "daily": [
       {
         "date": "2027-01-01",
-        "orders": 13,
-        "revenue": 530.98,
+        "orders": 30,
+        "revenue": 1381.48,
         "refunds": 0.0,
-        "aov": 40.84,
-        "new": 3,
-        "returning": 10,
-        "subscription_orders": 12,
-        "onetime_orders": 1
+        "aov": 46.05,
+        "new": 12,
+        "returning": 18,
+        "subscription_orders": 21,
+        "onetime_orders": 9
+      },
+      {
+        "date": "2027-01-02",
+        "orders": 3,
+        "revenue": 103.95,
+        "refunds": 0.0,
+        "aov": 34.65,
+        "new": 2,
+        "returning": 1,
+        "subscription_orders": 1,
+        "onetime_orders": 2
       }
     ],
     "products": [
       {
+        "product_id": "gid://shopify/Product/16828121579910",
+        "title": "LIT Daily Hydration: Chocolate - Compra única",
+        "orders": 9,
+        "units": 11,
+        "revenue": 415.8
+      },
+      {
         "product_id": "gid://shopify/Product/16008517550429",
         "title": "LIT Daily Hydration: Salty Lemon",
-        "orders": 5,
-        "units": 5,
-        "revenue": 181.33
+        "orders": 10,
+        "units": 10,
+        "revenue": 323.08
       },
       {
         "product_id": "gid://shopify/Product/16386839445853",
         "title": "LIT Hydration Pack: 3 cajas + 1 caja extra gratis",
+        "orders": 3,
+        "units": 3,
+        "revenue": 255.15
+      },
+      {
+        "product_id": "gid://shopify/Product/16386839478621",
+        "title": "LIT Hydration Pack: 3 cajas + 1 caja extra gratis - Compra única",
         "orders": 2,
         "units": 2,
-        "revenue": 170.1
+        "revenue": 226.8
       },
       {
         "product_id": "gid://shopify/Product/16272445112669",
@@ -907,38 +967,38 @@
         "revenue": 56.7
       },
       {
-        "product_id": "gid://shopify/Product/16828121579910",
-        "title": "LIT Daily Hydration: Chocolate - Compra única",
+        "product_id": "gid://shopify/Product/16272456188253",
+        "title": "LIT Daily Hydration: Peach",
+        "orders": 2,
+        "units": 2,
+        "revenue": 56.7
+      },
+      {
+        "product_id": "gid://shopify/Product/16272462053725",
+        "title": "LIT Daily Hydration: Raw",
+        "orders": 2,
+        "units": 2,
+        "revenue": 56.7
+      },
+      {
+        "product_id": "gid://shopify/Product/16827769454982",
+        "title": "LIT Daily Hydration: Chocolate",
+        "orders": 2,
+        "units": 2,
+        "revenue": 56.7
+      },
+      {
+        "product_id": "gid://shopify/Product/16182160523613",
+        "title": "LIT Daily Hydration: Salty Lemon - Compra única",
         "orders": 1,
         "units": 1,
         "revenue": 37.8
       },
       {
-        "product_id": "gid://shopify/Product/16272456188253",
-        "title": "LIT Daily Hydration: Peach",
-        "orders": 1,
-        "units": 1,
-        "revenue": 28.35
-      },
-      {
-        "product_id": "gid://shopify/Product/16272462053725",
-        "title": "LIT Daily Hydration: Raw",
-        "orders": 1,
-        "units": 1,
-        "revenue": 28.35
-      },
-      {
-        "product_id": "gid://shopify/Product/16827769454982",
-        "title": "LIT Daily Hydration: Chocolate",
-        "orders": 1,
-        "units": 1,
-        "revenue": 28.35
-      },
-      {
         "product_id": "gid://shopify/Product/15661738328413",
         "title": "Calcetines",
-        "orders": 4,
-        "units": 4,
+        "orders": 16,
+        "units": 16,
         "revenue": 0.0
       }
     ],
@@ -946,23 +1006,23 @@
       "new_vs_returning": [
         {
           "bucket": "new",
-          "orders": 3
+          "orders": 14
         },
         {
           "bucket": "returning",
-          "orders": 10
+          "orders": 19
         }
       ],
       "subscription_vs_onetime": [
         {
           "bucket": "subscription",
-          "orders": 12,
-          "revenue": 493.18
+          "orders": 22,
+          "revenue": 842.83
         },
         {
           "bucket": "onetime",
-          "orders": 1,
-          "revenue": 37.8
+          "orders": 11,
+          "revenue": 642.6
         }
       ]
     }
@@ -980,6 +1040,12 @@
     "daily": [
       {
         "date": "2027-01-01",
+        "orders": 0,
+        "revenue": 0.0,
+        "paid": 0.0
+      },
+      {
+        "date": "2027-01-02",
         "orders": 0,
         "revenue": 0.0,
         "paid": 0.0
@@ -1023,6 +1089,12 @@
     "daily": [
       {
         "date": "2027-01-01",
+        "orders": 0,
+        "revenue": 0.0,
+        "commission": 0.0
+      },
+      {
+        "date": "2027-01-02",
         "orders": 0,
         "revenue": 0.0,
         "commission": 0.0
